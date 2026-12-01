@@ -1,0 +1,7982 @@
+{
+ "absorb": {
+  "nome": "absorb",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "accelerock": {
+  "nome": "accelerock",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 1,
+  "geracao": 7
+ },
+ "acid": {
+  "nome": "acid",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "acid-armor": {
+  "nome": "acid-armor",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "acid-spray": {
+  "nome": "acid-spray",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "acrobatics": {
+  "nome": "acrobatics",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 55,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "acupressure": {
+  "nome": "acupressure",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "aerial-ace": {
+  "nome": "aerial-ace",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "aeroblast": {
+  "nome": "aeroblast",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "after-you": {
+  "nome": "after-you",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "agility": {
+  "nome": "agility",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "air-cutter": {
+  "nome": "air-cutter",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 95,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "air-slash": {
+  "nome": "air-slash",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "alluring-voice": {
+  "nome": "alluring-voice",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "ally-switch": {
+  "nome": "ally-switch",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 2,
+  "geracao": 5
+ },
+ "amnesia": {
+  "nome": "amnesia",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "anchor-shot": {
+  "nome": "anchor-shot",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "ancient-power": {
+  "nome": "ancient-power",
+  "tipo": "rock",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "apple-acid": {
+  "nome": "apple-acid",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "aqua-cutter": {
+  "nome": "aqua-cutter",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "aqua-jet": {
+  "nome": "aqua-jet",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "aqua-ring": {
+  "nome": "aqua-ring",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "aqua-step": {
+  "nome": "aqua-step",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "aqua-tail": {
+  "nome": "aqua-tail",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "arm-thrust": {
+  "nome": "arm-thrust",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "armor-cannon": {
+  "nome": "armor-cannon",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "aromatherapy": {
+  "nome": "aromatherapy",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "aromatic-mist": {
+  "nome": "aromatic-mist",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "assist": {
+  "nome": "assist",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "assurance": {
+  "nome": "assurance",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "astonish": {
+  "nome": "astonish",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "attack-order": {
+  "nome": "attack-order",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "attract": {
+  "nome": "attract",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "aura-sphere": {
+  "nome": "aura-sphere",
+  "tipo": "fighting",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "aura-wheel": {
+  "nome": "aura-wheel",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 110,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "aurora-beam": {
+  "nome": "aurora-beam",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "aurora-veil": {
+  "nome": "aurora-veil",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "autotomize": {
+  "nome": "autotomize",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "avalanche": {
+  "nome": "avalanche",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": -4,
+  "geracao": 4
+ },
+ "axe-kick": {
+  "nome": "axe-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "baby-doll-eyes": {
+  "nome": "baby-doll-eyes",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 6
+ },
+ "baneful-bunker": {
+  "nome": "baneful-bunker",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 7
+ },
+ "barb-barrage": {
+  "nome": "barb-barrage",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "barrage": {
+  "nome": "barrage",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "barrier": {
+  "nome": "barrier",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "baton-pass": {
+  "nome": "baton-pass",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "beak-blast": {
+  "nome": "beak-blast",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": -3,
+  "geracao": 7
+ },
+ "beat-up": {
+  "nome": "beat-up",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "belch": {
+  "nome": "belch",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "belly-drum": {
+  "nome": "belly-drum",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "bestow": {
+  "nome": "bestow",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "bide": {
+  "nome": "bide",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 1,
+  "geracao": 1
+ },
+ "bind": {
+  "nome": "bind",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bite": {
+  "nome": "bite",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bitter-blade": {
+  "nome": "bitter-blade",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "blast-burn": {
+  "nome": "blast-burn",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "blaze-kick": {
+  "nome": "blaze-kick",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "bleakwind-storm": {
+  "nome": "bleakwind-storm",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "blizzard": {
+  "nome": "blizzard",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 70,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "block": {
+  "nome": "block",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "blue-flare": {
+  "nome": "blue-flare",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 85,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "body-press": {
+  "nome": "body-press",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "body-slam": {
+  "nome": "body-slam",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bolt-beak": {
+  "nome": "bolt-beak",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "bolt-strike": {
+  "nome": "bolt-strike",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 130,
+  "precisao": 85,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "bone-club": {
+  "nome": "bone-club",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bone-rush": {
+  "nome": "bone-rush",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "bonemerang": {
+  "nome": "bonemerang",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "boomburst": {
+  "nome": "boomburst",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 140,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "bounce": {
+  "nome": "bounce",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 85,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "branch-poke": {
+  "nome": "branch-poke",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "brave-bird": {
+  "nome": "brave-bird",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "breaking-swipe": {
+  "nome": "breaking-swipe",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "brick-break": {
+  "nome": "brick-break",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "brine": {
+  "nome": "brine",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "brutal-swing": {
+  "nome": "brutal-swing",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "bubble": {
+  "nome": "bubble",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bubble-beam": {
+  "nome": "bubble-beam",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "bug-bite": {
+  "nome": "bug-bite",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "bug-buzz": {
+  "nome": "bug-buzz",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "bulk-up": {
+  "nome": "bulk-up",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "bulldoze": {
+  "nome": "bulldoze",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "bullet-punch": {
+  "nome": "bullet-punch",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "bullet-seed": {
+  "nome": "bullet-seed",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "burn-up": {
+  "nome": "burn-up",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "burning-bulwark": {
+  "nome": "burning-bulwark",
+  "tipo": "fire",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": 0,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 9
+ },
+ "burning-jealousy": {
+  "nome": "burning-jealousy",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "calm-mind": {
+  "nome": "calm-mind",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "camouflage": {
+  "nome": "camouflage",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "captivate": {
+  "nome": "captivate",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "charge": {
+  "nome": "charge",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "charge-beam": {
+  "nome": "charge-beam",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "charm": {
+  "nome": "charm",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "chatter": {
+  "nome": "chatter",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "chilling-water": {
+  "nome": "chilling-water",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "chilly-reception": {
+  "nome": "chilly-reception",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "chip-away": {
+  "nome": "chip-away",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "circle-throw": {
+  "nome": "circle-throw",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": -6,
+  "geracao": 5
+ },
+ "clamp": {
+  "nome": "clamp",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 35,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "clanging-scales": {
+  "nome": "clanging-scales",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "clangorous-soul": {
+  "nome": "clangorous-soul",
+  "tipo": "dragon",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "clear-smog": {
+  "nome": "clear-smog",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "close-combat": {
+  "nome": "close-combat",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "coaching": {
+  "nome": "coaching",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "coil": {
+  "nome": "coil",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "collision-course": {
+  "nome": "collision-course",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "comet-punch": {
+  "nome": "comet-punch",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 18,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "comeuppance": {
+  "nome": "comeuppance",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 1,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "confide": {
+  "nome": "confide",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "confuse-ray": {
+  "nome": "confuse-ray",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "confusion": {
+  "nome": "confusion",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "constrict": {
+  "nome": "constrict",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 10,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "conversion": {
+  "nome": "conversion",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "conversion-2": {
+  "nome": "conversion-2",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "copycat": {
+  "nome": "copycat",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "core-enforcer": {
+  "nome": "core-enforcer",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "corrosive-gas": {
+  "nome": "corrosive-gas",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "cosmic-power": {
+  "nome": "cosmic-power",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "cotton-guard": {
+  "nome": "cotton-guard",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "cotton-spore": {
+  "nome": "cotton-spore",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "counter": {
+  "nome": "counter",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": -5,
+  "geracao": 1
+ },
+ "court-change": {
+  "nome": "court-change",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "covet": {
+  "nome": "covet",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "crabhammer": {
+  "nome": "crabhammer",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "crafty-shield": {
+  "nome": "crafty-shield",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 3,
+  "geracao": 6
+ },
+ "cross-chop": {
+  "nome": "cross-chop",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "cross-poison": {
+  "nome": "cross-poison",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "crunch": {
+  "nome": "crunch",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "crush-claw": {
+  "nome": "crush-claw",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "crush-grip": {
+  "nome": "crush-grip",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "curse": {
+  "nome": "curse",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "cut": {
+  "nome": "cut",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 95,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "dark-pulse": {
+  "nome": "dark-pulse",
+  "tipo": "dark",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "dark-void": {
+  "nome": "dark-void",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 50,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "darkest-lariat": {
+  "nome": "darkest-lariat",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "dazzling-gleam": {
+  "nome": "dazzling-gleam",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "decorate": {
+  "nome": "decorate",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "defend-order": {
+  "nome": "defend-order",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "defense-curl": {
+  "nome": "defense-curl",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "defog": {
+  "nome": "defog",
+  "tipo": "flying",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "destiny-bond": {
+  "nome": "destiny-bond",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "detect": {
+  "nome": "detect",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 4,
+  "geracao": 2
+ },
+ "diamond-storm": {
+  "nome": "diamond-storm",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "dig": {
+  "nome": "dig",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "dire-claw": {
+  "nome": "dire-claw",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "disable": {
+  "nome": "disable",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "disarming-voice": {
+  "nome": "disarming-voice",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "discharge": {
+  "nome": "discharge",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "dive": {
+  "nome": "dive",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "dizzy-punch": {
+  "nome": "dizzy-punch",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "doodle": {
+  "nome": "doodle",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "doom-desire": {
+  "nome": "doom-desire",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 140,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "double-edge": {
+  "nome": "double-edge",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "double-hit": {
+  "nome": "double-hit",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 35,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "double-iron-bash": {
+  "nome": "double-iron-bash",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "double-kick": {
+  "nome": "double-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "double-shock": {
+  "nome": "double-shock",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "double-slap": {
+  "nome": "double-slap",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "double-team": {
+  "nome": "double-team",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "draco-meteor": {
+  "nome": "draco-meteor",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "dragon-ascent": {
+  "nome": "dragon-ascent",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "dragon-breath": {
+  "nome": "dragon-breath",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "dragon-cheer": {
+  "nome": "dragon-cheer",
+  "tipo": "dragon",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": 0,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "dragon-claw": {
+  "nome": "dragon-claw",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "dragon-dance": {
+  "nome": "dragon-dance",
+  "tipo": "dragon",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "dragon-darts": {
+  "nome": "dragon-darts",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "dragon-energy": {
+  "nome": "dragon-energy",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "dragon-hammer": {
+  "nome": "dragon-hammer",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "dragon-pulse": {
+  "nome": "dragon-pulse",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "dragon-rage": {
+  "nome": "dragon-rage",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "dragon-rush": {
+  "nome": "dragon-rush",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "dragon-tail": {
+  "nome": "dragon-tail",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": -6,
+  "geracao": 5
+ },
+ "drain-punch": {
+  "nome": "drain-punch",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "draining-kiss": {
+  "nome": "draining-kiss",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "dream-eater": {
+  "nome": "dream-eater",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "drill-peck": {
+  "nome": "drill-peck",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "drill-run": {
+  "nome": "drill-run",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "drum-beating": {
+  "nome": "drum-beating",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "dual-chop": {
+  "nome": "dual-chop",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "dual-wingbeat": {
+  "nome": "dual-wingbeat",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "dynamax-cannon": {
+  "nome": "dynamax-cannon",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "dynamic-punch": {
+  "nome": "dynamic-punch",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 50,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "earth-power": {
+  "nome": "earth-power",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "earthquake": {
+  "nome": "earthquake",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "echoed-voice": {
+  "nome": "echoed-voice",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "eerie-impulse": {
+  "nome": "eerie-impulse",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "egg-bomb": {
+  "nome": "egg-bomb",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "electric-terrain": {
+  "nome": "electric-terrain",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "electrify": {
+  "nome": "electrify",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "electro-ball": {
+  "nome": "electro-ball",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "electro-drift": {
+  "nome": "electro-drift",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "electro-shot": {
+  "nome": "electro-shot",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "electroweb": {
+  "nome": "electroweb",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "embargo": {
+  "nome": "embargo",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "ember": {
+  "nome": "ember",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "encore": {
+  "nome": "encore",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "endeavor": {
+  "nome": "endeavor",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "endure": {
+  "nome": "endure",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 2
+ },
+ "energy-ball": {
+  "nome": "energy-ball",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "entrainment": {
+  "nome": "entrainment",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "eruption": {
+  "nome": "eruption",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "eternabeam": {
+  "nome": "eternabeam",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 160,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "expanding-force": {
+  "nome": "expanding-force",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "explosion": {
+  "nome": "explosion",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 250,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "extrasensory": {
+  "nome": "extrasensory",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "extreme-speed": {
+  "nome": "extreme-speed",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 2,
+  "geracao": 2
+ },
+ "facade": {
+  "nome": "facade",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "fairy-lock": {
+  "nome": "fairy-lock",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "fairy-wind": {
+  "nome": "fairy-wind",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "fake-out": {
+  "nome": "fake-out",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 3,
+  "geracao": 3
+ },
+ "fake-tears": {
+  "nome": "fake-tears",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "false-surrender": {
+  "nome": "false-surrender",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "false-swipe": {
+  "nome": "false-swipe",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "feather-dance": {
+  "nome": "feather-dance",
+  "tipo": "flying",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "feint": {
+  "nome": "feint",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 2,
+  "geracao": 4
+ },
+ "feint-attack": {
+  "nome": "feint-attack",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "fell-stinger": {
+  "nome": "fell-stinger",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "fickle-beam": {
+  "nome": "fickle-beam",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "fiery-dance": {
+  "nome": "fiery-dance",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "fillet-away": {
+  "nome": "fillet-away",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "final-gambit": {
+  "nome": "final-gambit",
+  "tipo": "fighting",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "fire-blast": {
+  "nome": "fire-blast",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 85,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "fire-fang": {
+  "nome": "fire-fang",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "fire-lash": {
+  "nome": "fire-lash",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "fire-pledge": {
+  "nome": "fire-pledge",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "fire-punch": {
+  "nome": "fire-punch",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "fire-spin": {
+  "nome": "fire-spin",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 35,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "first-impression": {
+  "nome": "first-impression",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 2,
+  "geracao": 7
+ },
+ "fishious-rend": {
+  "nome": "fishious-rend",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "fissure": {
+  "nome": "fissure",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 30,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "flail": {
+  "nome": "flail",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "flame-burst": {
+  "nome": "flame-burst",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "flame-charge": {
+  "nome": "flame-charge",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "flame-wheel": {
+  "nome": "flame-wheel",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "flamethrower": {
+  "nome": "flamethrower",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "flare-blitz": {
+  "nome": "flare-blitz",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "flash": {
+  "nome": "flash",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "flash-cannon": {
+  "nome": "flash-cannon",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "flatter": {
+  "nome": "flatter",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "fleur-cannon": {
+  "nome": "fleur-cannon",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "fling": {
+  "nome": "fling",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "flip-turn": {
+  "nome": "flip-turn",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "floral-healing": {
+  "nome": "floral-healing",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "flower-shield": {
+  "nome": "flower-shield",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "flower-trick": {
+  "nome": "flower-trick",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "fly": {
+  "nome": "fly",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "flying-press": {
+  "nome": "flying-press",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "focus-blast": {
+  "nome": "focus-blast",
+  "tipo": "fighting",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 70,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "focus-energy": {
+  "nome": "focus-energy",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "focus-punch": {
+  "nome": "focus-punch",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": -3,
+  "geracao": 3
+ },
+ "follow-me": {
+  "nome": "follow-me",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 2,
+  "geracao": 3
+ },
+ "force-palm": {
+  "nome": "force-palm",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "foresight": {
+  "nome": "foresight",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "forests-curse": {
+  "nome": "forests-curse",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "foul-play": {
+  "nome": "foul-play",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "freeze-dry": {
+  "nome": "freeze-dry",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "frenzy-plant": {
+  "nome": "frenzy-plant",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "frost-breath": {
+  "nome": "frost-breath",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "frustration": {
+  "nome": "frustration",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "fury-attack": {
+  "nome": "fury-attack",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "fury-cutter": {
+  "nome": "fury-cutter",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 95,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "fury-swipes": {
+  "nome": "fury-swipes",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 18,
+  "precisao": 80,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "fusion-bolt": {
+  "nome": "fusion-bolt",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "fusion-flare": {
+  "nome": "fusion-flare",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "future-sight": {
+  "nome": "future-sight",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "gastro-acid": {
+  "nome": "gastro-acid",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "gear-grind": {
+  "nome": "gear-grind",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "gear-up": {
+  "nome": "gear-up",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "geomancy": {
+  "nome": "geomancy",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "giga-drain": {
+  "nome": "giga-drain",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "giga-impact": {
+  "nome": "giga-impact",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "gigaton-hammer": {
+  "nome": "gigaton-hammer",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 160,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "glaciate": {
+  "nome": "glaciate",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "glaive-rush": {
+  "nome": "glaive-rush",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "glare": {
+  "nome": "glare",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "grass-knot": {
+  "nome": "grass-knot",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "grass-pledge": {
+  "nome": "grass-pledge",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "grass-whistle": {
+  "nome": "grass-whistle",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 55,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "grassy-glide": {
+  "nome": "grassy-glide",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 55,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "grassy-terrain": {
+  "nome": "grassy-terrain",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "grav-apple": {
+  "nome": "grav-apple",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "gravity": {
+  "nome": "gravity",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "growl": {
+  "nome": "growl",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "growth": {
+  "nome": "growth",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "grudge": {
+  "nome": "grudge",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "guard-split": {
+  "nome": "guard-split",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "guard-swap": {
+  "nome": "guard-swap",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "guillotine": {
+  "nome": "guillotine",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 30,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "gunk-shot": {
+  "nome": "gunk-shot",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "gust": {
+  "nome": "gust",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "gyro-ball": {
+  "nome": "gyro-ball",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "hail": {
+  "nome": "hail",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "hammer-arm": {
+  "nome": "hammer-arm",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "hard-press": {
+  "nome": "hard-press",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 0,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "harden": {
+  "nome": "harden",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "haze": {
+  "nome": "haze",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "head-charge": {
+  "nome": "head-charge",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "head-smash": {
+  "nome": "head-smash",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 150,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "headbutt": {
+  "nome": "headbutt",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "headlong-rush": {
+  "nome": "headlong-rush",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "heal-bell": {
+  "nome": "heal-bell",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "heal-block": {
+  "nome": "heal-block",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "heal-order": {
+  "nome": "heal-order",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "heal-pulse": {
+  "nome": "heal-pulse",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "healing-wish": {
+  "nome": "healing-wish",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "heart-stamp": {
+  "nome": "heart-stamp",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "heart-swap": {
+  "nome": "heart-swap",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "heat-crash": {
+  "nome": "heat-crash",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "heat-wave": {
+  "nome": "heat-wave",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 95,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "heavy-slam": {
+  "nome": "heavy-slam",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "helping-hand": {
+  "nome": "helping-hand",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 5,
+  "geracao": 3
+ },
+ "hex": {
+  "nome": "hex",
+  "tipo": "ghost",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "hidden-power": {
+  "nome": "hidden-power",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "high-horsepower": {
+  "nome": "high-horsepower",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 95,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "high-jump-kick": {
+  "nome": "high-jump-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 130,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "hone-claws": {
+  "nome": "hone-claws",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "horn-attack": {
+  "nome": "horn-attack",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "horn-drill": {
+  "nome": "horn-drill",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 30,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "horn-leech": {
+  "nome": "horn-leech",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "howl": {
+  "nome": "howl",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "hurricane": {
+  "nome": "hurricane",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 70,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "hydro-cannon": {
+  "nome": "hydro-cannon",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "hydro-pump": {
+  "nome": "hydro-pump",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "hydro-steam": {
+  "nome": "hydro-steam",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "hyper-beam": {
+  "nome": "hyper-beam",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "hyper-drill": {
+  "nome": "hyper-drill",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "hyper-fang": {
+  "nome": "hyper-fang",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "hyper-voice": {
+  "nome": "hyper-voice",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "hyperspace-hole": {
+  "nome": "hyperspace-hole",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "hypnosis": {
+  "nome": "hypnosis",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 60,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "ice-ball": {
+  "nome": "ice-ball",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "ice-beam": {
+  "nome": "ice-beam",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "ice-fang": {
+  "nome": "ice-fang",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "ice-hammer": {
+  "nome": "ice-hammer",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "ice-punch": {
+  "nome": "ice-punch",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "ice-shard": {
+  "nome": "ice-shard",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "ice-spinner": {
+  "nome": "ice-spinner",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "icicle-crash": {
+  "nome": "icicle-crash",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "icicle-spear": {
+  "nome": "icicle-spear",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "icy-wind": {
+  "nome": "icy-wind",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "imprison": {
+  "nome": "imprison",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "incinerate": {
+  "nome": "incinerate",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "inferno": {
+  "nome": "inferno",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 50,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "infestation": {
+  "nome": "infestation",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "ingrain": {
+  "nome": "ingrain",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "instruct": {
+  "nome": "instruct",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "ion-deluge": {
+  "nome": "ion-deluge",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 25,
+  "prioridade": 1,
+  "geracao": 6
+ },
+ "iron-defense": {
+  "nome": "iron-defense",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "iron-head": {
+  "nome": "iron-head",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "iron-tail": {
+  "nome": "iron-tail",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "ivy-cudgel": {
+  "nome": "ivy-cudgel",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "jaw-lock": {
+  "nome": "jaw-lock",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "jet-punch": {
+  "nome": "jet-punch",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 1,
+  "geracao": 9
+ },
+ "judgment": {
+  "nome": "judgment",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "jump-kick": {
+  "nome": "jump-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "jungle-healing": {
+  "nome": "jungle-healing",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "karate-chop": {
+  "nome": "karate-chop",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "kinesis": {
+  "nome": "kinesis",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 80,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "kings-shield": {
+  "nome": "kings-shield",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 6
+ },
+ "knock-off": {
+  "nome": "knock-off",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "kowtow-cleave": {
+  "nome": "kowtow-cleave",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "lands-wrath": {
+  "nome": "lands-wrath",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "laser-focus": {
+  "nome": "laser-focus",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "lash-out": {
+  "nome": "lash-out",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "last-resort": {
+  "nome": "last-resort",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 140,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "last-respects": {
+  "nome": "last-respects",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "lava-plume": {
+  "nome": "lava-plume",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "leaf-blade": {
+  "nome": "leaf-blade",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "leaf-storm": {
+  "nome": "leaf-storm",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "leaf-tornado": {
+  "nome": "leaf-tornado",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "leafage": {
+  "nome": "leafage",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "leech-life": {
+  "nome": "leech-life",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "leech-seed": {
+  "nome": "leech-seed",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "leer": {
+  "nome": "leer",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "lick": {
+  "nome": "lick",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "life-dew": {
+  "nome": "life-dew",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "light-screen": {
+  "nome": "light-screen",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "liquidation": {
+  "nome": "liquidation",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "lock-on": {
+  "nome": "lock-on",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "lovely-kiss": {
+  "nome": "lovely-kiss",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 75,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "low-kick": {
+  "nome": "low-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "low-sweep": {
+  "nome": "low-sweep",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "lucky-chant": {
+  "nome": "lucky-chant",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "lumina-crash": {
+  "nome": "lumina-crash",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "lunar-blessing": {
+  "nome": "lunar-blessing",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "lunar-dance": {
+  "nome": "lunar-dance",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "lunge": {
+  "nome": "lunge",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "luster-purge": {
+  "nome": "luster-purge",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "mach-punch": {
+  "nome": "mach-punch",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 2
+ },
+ "magic-coat": {
+  "nome": "magic-coat",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 4,
+  "geracao": 3
+ },
+ "magic-powder": {
+  "nome": "magic-powder",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "magic-room": {
+  "nome": "magic-room",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "magical-leaf": {
+  "nome": "magical-leaf",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "magma-storm": {
+  "nome": "magma-storm",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 75,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "magnet-bomb": {
+  "nome": "magnet-bomb",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "magnet-rise": {
+  "nome": "magnet-rise",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "magnetic-flux": {
+  "nome": "magnetic-flux",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "magnitude": {
+  "nome": "magnitude",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "make-it-rain": {
+  "nome": "make-it-rain",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "malignant-chain": {
+  "nome": "malignant-chain",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "mat-block": {
+  "nome": "mat-block",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "matcha-gotcha": {
+  "nome": "matcha-gotcha",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "me-first": {
+  "nome": "me-first",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "mean-look": {
+  "nome": "mean-look",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "meditate": {
+  "nome": "meditate",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mega-drain": {
+  "nome": "mega-drain",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mega-kick": {
+  "nome": "mega-kick",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 75,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mega-punch": {
+  "nome": "mega-punch",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "megahorn": {
+  "nome": "megahorn",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "memento": {
+  "nome": "memento",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "metal-burst": {
+  "nome": "metal-burst",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "metal-claw": {
+  "nome": "metal-claw",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 95,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "metal-sound": {
+  "nome": "metal-sound",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 85,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "meteor-assault": {
+  "nome": "meteor-assault",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "meteor-beam": {
+  "nome": "meteor-beam",
+  "tipo": "rock",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "meteor-mash": {
+  "nome": "meteor-mash",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "metronome": {
+  "nome": "metronome",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mighty-cleave": {
+  "nome": "mighty-cleave",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "milk-drink": {
+  "nome": "milk-drink",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "mimic": {
+  "nome": "mimic",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mind-blown": {
+  "nome": "mind-blown",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "mind-reader": {
+  "nome": "mind-reader",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "minimize": {
+  "nome": "minimize",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "miracle-eye": {
+  "nome": "miracle-eye",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "mirror-coat": {
+  "nome": "mirror-coat",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": -5,
+  "geracao": 2
+ },
+ "mirror-move": {
+  "nome": "mirror-move",
+  "tipo": "flying",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mirror-shot": {
+  "nome": "mirror-shot",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "mist": {
+  "nome": "mist",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "mist-ball": {
+  "nome": "mist-ball",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "misty-explosion": {
+  "nome": "misty-explosion",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "misty-terrain": {
+  "nome": "misty-terrain",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "moonblast": {
+  "nome": "moonblast",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "moongeist-beam": {
+  "nome": "moongeist-beam",
+  "tipo": "ghost",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "moonlight": {
+  "nome": "moonlight",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "morning-sun": {
+  "nome": "morning-sun",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "mortal-spin": {
+  "nome": "mortal-spin",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "mud-bomb": {
+  "nome": "mud-bomb",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "mud-shot": {
+  "nome": "mud-shot",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "mud-slap": {
+  "nome": "mud-slap",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "mud-sport": {
+  "nome": "mud-sport",
+  "tipo": "ground",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "muddy-water": {
+  "nome": "muddy-water",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "multi-attack": {
+  "nome": "multi-attack",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "mystical-fire": {
+  "nome": "mystical-fire",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "mystical-power": {
+  "nome": "mystical-power",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "nasty-plot": {
+  "nome": "nasty-plot",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "natural-gift": {
+  "nome": "natural-gift",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "nature-power": {
+  "nome": "nature-power",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "natures-madness": {
+  "nome": "natures-madness",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "needle-arm": {
+  "nome": "needle-arm",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "night-daze": {
+  "nome": "night-daze",
+  "tipo": "dark",
+  "categoria": "special",
+  "poder": 85,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "night-shade": {
+  "nome": "night-shade",
+  "tipo": "ghost",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "night-slash": {
+  "nome": "night-slash",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "nightmare": {
+  "nome": "nightmare",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "no-retreat": {
+  "nome": "no-retreat",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "noble-roar": {
+  "nome": "noble-roar",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "nuzzle": {
+  "nome": "nuzzle",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "oblivion-wing": {
+  "nome": "oblivion-wing",
+  "tipo": "flying",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "obstruct": {
+  "nome": "obstruct",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 8
+ },
+ "octazooka": {
+  "nome": "octazooka",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "octolock": {
+  "nome": "octolock",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "odor-sleuth": {
+  "nome": "odor-sleuth",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "ominous-wind": {
+  "nome": "ominous-wind",
+  "tipo": "ghost",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "order-up": {
+  "nome": "order-up",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "origin-pulse": {
+  "nome": "origin-pulse",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "outrage": {
+  "nome": "outrage",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "overdrive": {
+  "nome": "overdrive",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "overheat": {
+  "nome": "overheat",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 130,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "pain-split": {
+  "nome": "pain-split",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "parabolic-charge": {
+  "nome": "parabolic-charge",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "parting-shot": {
+  "nome": "parting-shot",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "pay-day": {
+  "nome": "pay-day",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "payback": {
+  "nome": "payback",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "peck": {
+  "nome": "peck",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 35,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "perish-song": {
+  "nome": "perish-song",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "petal-blizzard": {
+  "nome": "petal-blizzard",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "petal-dance": {
+  "nome": "petal-dance",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "phantom-force": {
+  "nome": "phantom-force",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "photon-geyser": {
+  "nome": "photon-geyser",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "pin-missile": {
+  "nome": "pin-missile",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 95,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "plasma-fists": {
+  "nome": "plasma-fists",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "play-nice": {
+  "nome": "play-nice",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "play-rough": {
+  "nome": "play-rough",
+  "tipo": "fairy",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "pluck": {
+  "nome": "pluck",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "poison-fang": {
+  "nome": "poison-fang",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "poison-gas": {
+  "nome": "poison-gas",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 90,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "poison-jab": {
+  "nome": "poison-jab",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "poison-powder": {
+  "nome": "poison-powder",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 75,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "poison-sting": {
+  "nome": "poison-sting",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "poison-tail": {
+  "nome": "poison-tail",
+  "tipo": "poison",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "pollen-puff": {
+  "nome": "pollen-puff",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "poltergeist": {
+  "nome": "poltergeist",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 110,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "population-bomb": {
+  "nome": "population-bomb",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "pounce": {
+  "nome": "pounce",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "pound": {
+  "nome": "pound",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "powder": {
+  "nome": "powder",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 1,
+  "geracao": 6
+ },
+ "powder-snow": {
+  "nome": "powder-snow",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "power-gem": {
+  "nome": "power-gem",
+  "tipo": "rock",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "power-shift": {
+  "nome": "power-shift",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "power-split": {
+  "nome": "power-split",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "power-swap": {
+  "nome": "power-swap",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "power-trick": {
+  "nome": "power-trick",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "power-trip": {
+  "nome": "power-trip",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "power-up-punch": {
+  "nome": "power-up-punch",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "power-whip": {
+  "nome": "power-whip",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "precipice-blades": {
+  "nome": "precipice-blades",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "present": {
+  "nome": "present",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "prismatic-laser": {
+  "nome": "prismatic-laser",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 160,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "protect": {
+  "nome": "protect",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 2
+ },
+ "psybeam": {
+  "nome": "psybeam",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "psyblade": {
+  "nome": "psyblade",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "psych-up": {
+  "nome": "psych-up",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "psychic": {
+  "nome": "psychic",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "psychic-fangs": {
+  "nome": "psychic-fangs",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "psychic-noise": {
+  "nome": "psychic-noise",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "psychic-terrain": {
+  "nome": "psychic-terrain",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "psycho-boost": {
+  "nome": "psycho-boost",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 140,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "psycho-cut": {
+  "nome": "psycho-cut",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "psycho-shift": {
+  "nome": "psycho-shift",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "psyshield-bash": {
+  "nome": "psyshield-bash",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "psyshock": {
+  "nome": "psyshock",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "psystrike": {
+  "nome": "psystrike",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "psywave": {
+  "nome": "psywave",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "punishment": {
+  "nome": "punishment",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "purify": {
+  "nome": "purify",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "pursuit": {
+  "nome": "pursuit",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "pyro-ball": {
+  "nome": "pyro-ball",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "quash": {
+  "nome": "quash",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "quick-attack": {
+  "nome": "quick-attack",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 1
+ },
+ "quick-guard": {
+  "nome": "quick-guard",
+  "tipo": "fighting",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 3,
+  "geracao": 5
+ },
+ "quiver-dance": {
+  "nome": "quiver-dance",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "rage": {
+  "nome": "rage",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "rage-fist": {
+  "nome": "rage-fist",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "rage-powder": {
+  "nome": "rage-powder",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 2,
+  "geracao": 5
+ },
+ "raging-bull": {
+  "nome": "raging-bull",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "raging-fury": {
+  "nome": "raging-fury",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "rain-dance": {
+  "nome": "rain-dance",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "rapid-spin": {
+  "nome": "rapid-spin",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "razor-leaf": {
+  "nome": "razor-leaf",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "razor-shell": {
+  "nome": "razor-shell",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "razor-wind": {
+  "nome": "razor-wind",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "recover": {
+  "nome": "recover",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "recycle": {
+  "nome": "recycle",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "reflect": {
+  "nome": "reflect",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "reflect-type": {
+  "nome": "reflect-type",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "refresh": {
+  "nome": "refresh",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "relic-song": {
+  "nome": "relic-song",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "rest": {
+  "nome": "rest",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "retaliate": {
+  "nome": "retaliate",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "return": {
+  "nome": "return",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "revelation-dance": {
+  "nome": "revelation-dance",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "revenge": {
+  "nome": "revenge",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": -4,
+  "geracao": 3
+ },
+ "reversal": {
+  "nome": "reversal",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "revival-blessing": {
+  "nome": "revival-blessing",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 1,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "rising-voltage": {
+  "nome": "rising-voltage",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "roar": {
+  "nome": "roar",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": -6,
+  "geracao": 1
+ },
+ "roar-of-time": {
+  "nome": "roar-of-time",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "rock-blast": {
+  "nome": "rock-blast",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "rock-climb": {
+  "nome": "rock-climb",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "rock-polish": {
+  "nome": "rock-polish",
+  "tipo": "rock",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "rock-slide": {
+  "nome": "rock-slide",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "rock-smash": {
+  "nome": "rock-smash",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "rock-throw": {
+  "nome": "rock-throw",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "rock-tomb": {
+  "nome": "rock-tomb",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "rock-wrecker": {
+  "nome": "rock-wrecker",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 150,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "role-play": {
+  "nome": "role-play",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "rolling-kick": {
+  "nome": "rolling-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "rollout": {
+  "nome": "rollout",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "roost": {
+  "nome": "roost",
+  "tipo": "flying",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "rototiller": {
+  "nome": "rototiller",
+  "tipo": "ground",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "round": {
+  "nome": "round",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "ruination": {
+  "nome": "ruination",
+  "tipo": "dark",
+  "categoria": "special",
+  "poder": 1,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "sacred-fire": {
+  "nome": "sacred-fire",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sacred-sword": {
+  "nome": "sacred-sword",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "safeguard": {
+  "nome": "safeguard",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "salt-cure": {
+  "nome": "salt-cure",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "sand-attack": {
+  "nome": "sand-attack",
+  "tipo": "ground",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sand-tomb": {
+  "nome": "sand-tomb",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 35,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "sandsear-storm": {
+  "nome": "sandsear-storm",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "sandstorm": {
+  "nome": "sandstorm",
+  "tipo": "rock",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "scald": {
+  "nome": "scald",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "scale-shot": {
+  "nome": "scale-shot",
+  "tipo": "dragon",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "scary-face": {
+  "nome": "scary-face",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "scorching-sands": {
+  "nome": "scorching-sands",
+  "tipo": "ground",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "scratch": {
+  "nome": "scratch",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "screech": {
+  "nome": "screech",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 85,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "searing-shot": {
+  "nome": "searing-shot",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "secret-power": {
+  "nome": "secret-power",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "secret-sword": {
+  "nome": "secret-sword",
+  "tipo": "fighting",
+  "categoria": "special",
+  "poder": 85,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "seed-bomb": {
+  "nome": "seed-bomb",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "seed-flare": {
+  "nome": "seed-flare",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 85,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "seismic-toss": {
+  "nome": "seismic-toss",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "self-destruct": {
+  "nome": "self-destruct",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 200,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "shadow-ball": {
+  "nome": "shadow-ball",
+  "tipo": "ghost",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "shadow-claw": {
+  "nome": "shadow-claw",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "shadow-force": {
+  "nome": "shadow-force",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "shadow-punch": {
+  "nome": "shadow-punch",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "shadow-sneak": {
+  "nome": "shadow-sneak",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "sharpen": {
+  "nome": "sharpen",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "shed-tail": {
+  "nome": "shed-tail",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "sheer-cold": {
+  "nome": "sheer-cold",
+  "tipo": "ice",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 30,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "shell-smash": {
+  "nome": "shell-smash",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "shell-trap": {
+  "nome": "shell-trap",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": -3,
+  "geracao": 7
+ },
+ "shelter": {
+  "nome": "shelter",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "shift-gear": {
+  "nome": "shift-gear",
+  "tipo": "steel",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "shock-wave": {
+  "nome": "shock-wave",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "shore-up": {
+  "nome": "shore-up",
+  "tipo": "ground",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "signal-beam": {
+  "nome": "signal-beam",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "silk-trap": {
+  "nome": "silk-trap",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 9
+ },
+ "silver-wind": {
+  "nome": "silver-wind",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "simple-beam": {
+  "nome": "simple-beam",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "sing": {
+  "nome": "sing",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 55,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sketch": {
+  "nome": "sketch",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 1,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "skill-swap": {
+  "nome": "skill-swap",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "skitter-smack": {
+  "nome": "skitter-smack",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "skull-bash": {
+  "nome": "skull-bash",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 130,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sky-attack": {
+  "nome": "sky-attack",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 140,
+  "precisao": 90,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sky-drop": {
+  "nome": "sky-drop",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "sky-uppercut": {
+  "nome": "sky-uppercut",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 85,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "slack-off": {
+  "nome": "slack-off",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "slam": {
+  "nome": "slam",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 75,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "slash": {
+  "nome": "slash",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sleep-powder": {
+  "nome": "sleep-powder",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 75,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sleep-talk": {
+  "nome": "sleep-talk",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sludge": {
+  "nome": "sludge",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sludge-bomb": {
+  "nome": "sludge-bomb",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sludge-wave": {
+  "nome": "sludge-wave",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 95,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "smack-down": {
+  "nome": "smack-down",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "smart-strike": {
+  "nome": "smart-strike",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "smelling-salts": {
+  "nome": "smelling-salts",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "smog": {
+  "nome": "smog",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 30,
+  "precisao": 70,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "smokescreen": {
+  "nome": "smokescreen",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "snarl": {
+  "nome": "snarl",
+  "tipo": "dark",
+  "categoria": "special",
+  "poder": 55,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "snatch": {
+  "nome": "snatch",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 3
+ },
+ "snipe-shot": {
+  "nome": "snipe-shot",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "snore": {
+  "nome": "snore",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "snowscape": {
+  "nome": "snowscape",
+  "tipo": "ice",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "soak": {
+  "nome": "soak",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "soft-boiled": {
+  "nome": "soft-boiled",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "solar-beam": {
+  "nome": "solar-beam",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "solar-blade": {
+  "nome": "solar-blade",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 125,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "sonic-boom": {
+  "nome": "sonic-boom",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "spacial-rend": {
+  "nome": "spacial-rend",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "spark": {
+  "nome": "spark",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sparkling-aria": {
+  "nome": "sparkling-aria",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "spectral-thief": {
+  "nome": "spectral-thief",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "speed-swap": {
+  "nome": "speed-swap",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "spicy-extract": {
+  "nome": "spicy-extract",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "spider-web": {
+  "nome": "spider-web",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "spike-cannon": {
+  "nome": "spike-cannon",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "spikes": {
+  "nome": "spikes",
+  "tipo": "ground",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "spiky-shield": {
+  "nome": "spiky-shield",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 4,
+  "geracao": 6
+ },
+ "spin-out": {
+  "nome": "spin-out",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "spirit-break": {
+  "nome": "spirit-break",
+  "tipo": "fairy",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "spirit-shackle": {
+  "nome": "spirit-shackle",
+  "tipo": "ghost",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "spit-up": {
+  "nome": "spit-up",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "spite": {
+  "nome": "spite",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "splash": {
+  "nome": "splash",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "spore": {
+  "nome": "spore",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "spotlight": {
+  "nome": "spotlight",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 3,
+  "geracao": 7
+ },
+ "springtide-storm": {
+  "nome": "springtide-storm",
+  "tipo": "fairy",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "stealth-rock": {
+  "nome": "stealth-rock",
+  "tipo": "rock",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "steam-eruption": {
+  "nome": "steam-eruption",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "steamroller": {
+  "nome": "steamroller",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "steel-beam": {
+  "nome": "steel-beam",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 140,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "steel-roller": {
+  "nome": "steel-roller",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 130,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "steel-wing": {
+  "nome": "steel-wing",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 90,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sticky-web": {
+  "nome": "sticky-web",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "stockpile": {
+  "nome": "stockpile",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "stomp": {
+  "nome": "stomp",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "stomping-tantrum": {
+  "nome": "stomping-tantrum",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "stone-axe": {
+  "nome": "stone-axe",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "stone-edge": {
+  "nome": "stone-edge",
+  "tipo": "rock",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "stored-power": {
+  "nome": "stored-power",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 20,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "storm-throw": {
+  "nome": "storm-throw",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "strength": {
+  "nome": "strength",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "strength-sap": {
+  "nome": "strength-sap",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "string-shot": {
+  "nome": "string-shot",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 95,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "struggle-bug": {
+  "nome": "struggle-bug",
+  "tipo": "bug",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "stuff-cheeks": {
+  "nome": "stuff-cheeks",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "stun-spore": {
+  "nome": "stun-spore",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 75,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "submission": {
+  "nome": "submission",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 80,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "substitute": {
+  "nome": "substitute",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "sucker-punch": {
+  "nome": "sucker-punch",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "sunny-day": {
+  "nome": "sunny-day",
+  "tipo": "fire",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sunsteel-strike": {
+  "nome": "sunsteel-strike",
+  "tipo": "steel",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "super-fang": {
+  "nome": "super-fang",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": null,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "supercell-slam": {
+  "nome": "supercell-slam",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 100,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "superpower": {
+  "nome": "superpower",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "supersonic": {
+  "nome": "supersonic",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 55,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "surf": {
+  "nome": "surf",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "swagger": {
+  "nome": "swagger",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "swallow": {
+  "nome": "swallow",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "sweet-kiss": {
+  "nome": "sweet-kiss",
+  "tipo": "fairy",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 75,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "sweet-scent": {
+  "nome": "sweet-scent",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "swift": {
+  "nome": "swift",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "switcheroo": {
+  "nome": "switcheroo",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "swords-dance": {
+  "nome": "swords-dance",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "synchronoise": {
+  "nome": "synchronoise",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "synthesis": {
+  "nome": "synthesis",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "syrup-bomb": {
+  "nome": "syrup-bomb",
+  "tipo": "grass",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "tachyon-cutter": {
+  "nome": "tachyon-cutter",
+  "tipo": "steel",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 0,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "tackle": {
+  "nome": "tackle",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "tail-glow": {
+  "nome": "tail-glow",
+  "tipo": "bug",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "tail-slap": {
+  "nome": "tail-slap",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 85,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "tail-whip": {
+  "nome": "tail-whip",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "tailwind": {
+  "nome": "tailwind",
+  "tipo": "flying",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "take-down": {
+  "nome": "take-down",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 85,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "take-heart": {
+  "nome": "take-heart",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "tar-shot": {
+  "nome": "tar-shot",
+  "tipo": "rock",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "taunt": {
+  "nome": "taunt",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "tearful-look": {
+  "nome": "tearful-look",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "teatime": {
+  "nome": "teatime",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "techno-blast": {
+  "nome": "techno-blast",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "teeter-dance": {
+  "nome": "teeter-dance",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "telekinesis": {
+  "nome": "telekinesis",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "teleport": {
+  "nome": "teleport",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": -6,
+  "geracao": 1
+ },
+ "temper-flare": {
+  "nome": "temper-flare",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "tera-blast": {
+  "nome": "tera-blast",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "tera-starstorm": {
+  "nome": "tera-starstorm",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "terrain-pulse": {
+  "nome": "terrain-pulse",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "thief": {
+  "nome": "thief",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "thousand-arrows": {
+  "nome": "thousand-arrows",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "thousand-waves": {
+  "nome": "thousand-waves",
+  "tipo": "ground",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "thrash": {
+  "nome": "thrash",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "throat-chop": {
+  "nome": "throat-chop",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "thunder": {
+  "nome": "thunder",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 110,
+  "precisao": 70,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "thunder-cage": {
+  "nome": "thunder-cage",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "thunder-fang": {
+  "nome": "thunder-fang",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 95,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "thunder-punch": {
+  "nome": "thunder-punch",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "thunder-shock": {
+  "nome": "thunder-shock",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "thunder-wave": {
+  "nome": "thunder-wave",
+  "tipo": "electric",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "thunderbolt": {
+  "nome": "thunderbolt",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "thunderclap": {
+  "nome": "thunderclap",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 1,
+  "geracao": 9
+ },
+ "tickle": {
+  "nome": "tickle",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "tidy-up": {
+  "nome": "tidy-up",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": 0,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "topsy-turvy": {
+  "nome": "topsy-turvy",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "torch-song": {
+  "nome": "torch-song",
+  "tipo": "fire",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "torment": {
+  "nome": "torment",
+  "tipo": "dark",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "toxic": {
+  "nome": "toxic",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "toxic-spikes": {
+  "nome": "toxic-spikes",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "toxic-thread": {
+  "nome": "toxic-thread",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "trailblaze": {
+  "nome": "trailblaze",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "transform": {
+  "nome": "transform",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "tri-attack": {
+  "nome": "tri-attack",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "trick": {
+  "nome": "trick",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "trick-or-treat": {
+  "nome": "trick-or-treat",
+  "tipo": "ghost",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "trick-room": {
+  "nome": "trick-room",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": -7,
+  "geracao": 4
+ },
+ "triple-axel": {
+  "nome": "triple-axel",
+  "tipo": "ice",
+  "categoria": "physical",
+  "poder": 20,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "triple-dive": {
+  "nome": "triple-dive",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 30,
+  "precisao": 95,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "triple-kick": {
+  "nome": "triple-kick",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 10,
+  "precisao": 90,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "trop-kick": {
+  "nome": "trop-kick",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 7
+ },
+ "trump-card": {
+  "nome": "trump-card",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": null,
+  "precisao": null,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "twin-beam": {
+  "nome": "twin-beam",
+  "tipo": "psychic",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 9
+ },
+ "twineedle": {
+  "nome": "twineedle",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 25,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "twister": {
+  "nome": "twister",
+  "tipo": "dragon",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "u-turn": {
+  "nome": "u-turn",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "upper-hand": {
+  "nome": "upper-hand",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 3,
+  "geracao": 9
+ },
+ "uproar": {
+  "nome": "uproar",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "v-create": {
+  "nome": "v-create",
+  "tipo": "fire",
+  "categoria": "physical",
+  "poder": 180,
+  "precisao": 95,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "vacuum-wave": {
+  "nome": "vacuum-wave",
+  "tipo": "fighting",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 1,
+  "geracao": 4
+ },
+ "venom-drench": {
+  "nome": "venom-drench",
+  "tipo": "poison",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 6
+ },
+ "venoshock": {
+  "nome": "venoshock",
+  "tipo": "poison",
+  "categoria": "special",
+  "poder": 65,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "vice-grip": {
+  "nome": "vice-grip",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 55,
+  "precisao": 100,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "vine-whip": {
+  "nome": "vine-whip",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 45,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "vital-throw": {
+  "nome": "vital-throw",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": -1,
+  "geracao": 2
+ },
+ "volt-switch": {
+  "nome": "volt-switch",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "volt-tackle": {
+  "nome": "volt-tackle",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "wake-up-slap": {
+  "nome": "wake-up-slap",
+  "tipo": "fighting",
+  "categoria": "physical",
+  "poder": 70,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "water-gun": {
+  "nome": "water-gun",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 40,
+  "precisao": 100,
+  "pp": 25,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "water-pledge": {
+  "nome": "water-pledge",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "water-pulse": {
+  "nome": "water-pulse",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "water-shuriken": {
+  "nome": "water-shuriken",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 15,
+  "precisao": 100,
+  "pp": 20,
+  "prioridade": 1,
+  "geracao": 6
+ },
+ "water-sport": {
+  "nome": "water-sport",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "water-spout": {
+  "nome": "water-spout",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 150,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "waterfall": {
+  "nome": "waterfall",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "wave-crash": {
+  "nome": "wave-crash",
+  "tipo": "water",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "weather-ball": {
+  "nome": "weather-ball",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": 50,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "whirlpool": {
+  "nome": "whirlpool",
+  "tipo": "water",
+  "categoria": "special",
+  "poder": 35,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "whirlwind": {
+  "nome": "whirlwind",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 20,
+  "prioridade": -6,
+  "geracao": 1
+ },
+ "wicked-blow": {
+  "nome": "wicked-blow",
+  "tipo": "dark",
+  "categoria": "physical",
+  "poder": 75,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "wide-guard": {
+  "nome": "wide-guard",
+  "tipo": "rock",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 3,
+  "geracao": 5
+ },
+ "wild-charge": {
+  "nome": "wild-charge",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 90,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "wildbolt-storm": {
+  "nome": "wildbolt-storm",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 100,
+  "precisao": 80,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 8
+ },
+ "will-o-wisp": {
+  "nome": "will-o-wisp",
+  "tipo": "fire",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 85,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "wing-attack": {
+  "nome": "wing-attack",
+  "tipo": "flying",
+  "categoria": "physical",
+  "poder": 60,
+  "precisao": 100,
+  "pp": 35,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "wish": {
+  "nome": "wish",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "withdraw": {
+  "nome": "withdraw",
+  "tipo": "water",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 40,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "wonder-room": {
+  "nome": "wonder-room",
+  "tipo": "psychic",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "wood-hammer": {
+  "nome": "wood-hammer",
+  "tipo": "grass",
+  "categoria": "physical",
+  "poder": 120,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "work-up": {
+  "nome": "work-up",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 30,
+  "prioridade": 0,
+  "geracao": 5
+ },
+ "worry-seed": {
+  "nome": "worry-seed",
+  "tipo": "grass",
+  "categoria": "status",
+  "poder": null,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "wrap": {
+  "nome": "wrap",
+  "tipo": "normal",
+  "categoria": "physical",
+  "poder": 15,
+  "precisao": 90,
+  "pp": 20,
+  "prioridade": 0,
+  "geracao": 1
+ },
+ "wring-out": {
+  "nome": "wring-out",
+  "tipo": "normal",
+  "categoria": "special",
+  "poder": null,
+  "precisao": 100,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "x-scissor": {
+  "nome": "x-scissor",
+  "tipo": "bug",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "yawn": {
+  "nome": "yawn",
+  "tipo": "normal",
+  "categoria": "status",
+  "poder": null,
+  "precisao": null,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 3
+ },
+ "zap-cannon": {
+  "nome": "zap-cannon",
+  "tipo": "electric",
+  "categoria": "special",
+  "poder": 120,
+  "precisao": 50,
+  "pp": 5,
+  "prioridade": 0,
+  "geracao": 2
+ },
+ "zen-headbutt": {
+  "nome": "zen-headbutt",
+  "tipo": "psychic",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 90,
+  "pp": 15,
+  "prioridade": 0,
+  "geracao": 4
+ },
+ "zing-zap": {
+  "nome": "zing-zap",
+  "tipo": "electric",
+  "categoria": "physical",
+  "poder": 80,
+  "precisao": 100,
+  "pp": 10,
+  "prioridade": 0,
+  "geracao": 7
+ }
+}

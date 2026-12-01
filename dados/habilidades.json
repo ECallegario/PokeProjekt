@@ -1,0 +1,1138 @@
+{
+ "adaptability": {
+  "nome": "adaptability",
+  "descricao": "Increases the same-type attack bonus from 1.5× to 2×."
+ },
+ "aftermath": {
+  "nome": "aftermath",
+  "descricao": "Damages the attacker for 1/4 its max HP when knocked out by a contact move."
+ },
+ "air-lock": {
+  "nome": "air-lock",
+  "descricao": "Negates all effects of weather, but does not prevent the weather itself."
+ },
+ "analytic": {
+  "nome": "analytic",
+  "descricao": "Strengthens moves to 1.3× their power when moving last."
+ },
+ "anger-point": {
+  "nome": "anger-point",
+  "descricao": "Raises Attack to the maximum of six stages upon receiving a critical hit."
+ },
+ "anger-shell": {
+  "nome": "anger-shell",
+  "descricao": "When the Pokémon's HP drops below half, Anger Shell lowers its Defense and Special Defense but its Attack, Special Attack and Speed are raised."
+ },
+ "anticipation": {
+  "nome": "anticipation",
+  "descricao": "Notifies all trainers upon entering battle if an opponent has a super-effective move, Self-Destruct, Explosion, or a one-hit KO move."
+ },
+ "arena-trap": {
+  "nome": "arena-trap",
+  "descricao": "Prevents opponents from fleeing or switching out.  Eluded by Flying-types and Pokémon in the air."
+ },
+ "armor-tail": {
+  "nome": "armor-tail",
+  "descricao": "Prevents the opponent from using any moves that have priority, such as Quick Attack."
+ },
+ "aroma-veil": {
+  "nome": "aroma-veil",
+  "descricao": "Protects allies against moves that affect their mental state."
+ },
+ "aura-break": {
+  "nome": "aura-break",
+  "descricao": "Makes Dark Aura and Fairy Aura weaken moves of their respective types."
+ },
+ "bad-dreams": {
+  "nome": "bad-dreams",
+  "descricao": "Damages sleeping opponents for 1/8 their max HP after each turn."
+ },
+ "ball-fetch": {
+  "nome": "ball-fetch",
+  "descricao": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle."
+ },
+ "battery": {
+  "nome": "battery",
+  "descricao": "Ally Pokémon's moves have their power increased to 1.3×."
+ },
+ "battle-armor": {
+  "nome": "battle-armor",
+  "descricao": "Protects against critical hits."
+ },
+ "beads-of-ruin": {
+  "nome": "beads-of-ruin",
+  "descricao": "Lowers Special Defense of all Pokémon except itself."
+ },
+ "beast-boost": {
+  "nome": "beast-boost",
+  "descricao": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon."
+ },
+ "berserk": {
+  "nome": "berserk",
+  "descricao": "Raises this Pokémon's Special Attack by one stage every time its HP drops below half."
+ },
+ "big-pecks": {
+  "nome": "big-pecks",
+  "descricao": "Protects against Defense drops."
+ },
+ "blaze": {
+  "nome": "blaze",
+  "descricao": "Strengthens Fire moves to inflict 1.5× damage at 1/3 max HP or less."
+ },
+ "bulletproof": {
+  "nome": "bulletproof",
+  "descricao": "Protects against bullet, ball, and bomb-based moves."
+ },
+ "cheek-pouch": {
+  "nome": "cheek-pouch",
+  "descricao": "Restores HP upon eating a Berry, in addition to the Berry's effect."
+ },
+ "chilling-neigh": {
+  "nome": "chilling-neigh",
+  "descricao": "Boosts Attack after knocking out a Pokémon."
+ },
+ "chlorophyll": {
+  "nome": "chlorophyll",
+  "descricao": "Doubles Speed during strong sunlight."
+ },
+ "clear-body": {
+  "nome": "clear-body",
+  "descricao": "Prevents stats from being lowered by other Pokémon."
+ },
+ "cloud-nine": {
+  "nome": "cloud-nine",
+  "descricao": "Negates all effects of weather, but does not prevent the weather itself."
+ },
+ "color-change": {
+  "nome": "color-change",
+  "descricao": "Changes type to match when hit by a damaging move."
+ },
+ "comatose": {
+  "nome": "comatose",
+  "descricao": "This Pokémon always  acts as though it were Asleep."
+ },
+ "commander": {
+  "nome": "commander",
+  "descricao": "Goes inside the mouth of an ally Dondozo if one is on the field."
+ },
+ "competitive": {
+  "nome": "competitive",
+  "descricao": "Raises Special Attack by two stages upon having any stat lowered."
+ },
+ "compound-eyes": {
+  "nome": "compound-eyes",
+  "descricao": "Increases moves' accuracy to 1.3×."
+ },
+ "contrary": {
+  "nome": "contrary",
+  "descricao": "Inverts stat changes."
+ },
+ "corrosion": {
+  "nome": "corrosion",
+  "descricao": "This Pokémon can inflict poison on Poison and Steel Pokémon."
+ },
+ "costar": {
+  "nome": "costar",
+  "descricao": "Copies ally's stat changes on entering battle."
+ },
+ "cotton-down": {
+  "nome": "cotton-down",
+  "descricao": "When Ignores moves and abilities that draw in moves."
+ },
+ "cud-chew": {
+  "nome": "cud-chew",
+  "descricao": "Causes the Pokémon to reuse an already consumed Berry at the end of the next turn."
+ },
+ "cursed-body": {
+  "nome": "cursed-body",
+  "descricao": "Has a 30% chance of Disabling any move that hits the Pokémon."
+ },
+ "cute-charm": {
+  "nome": "cute-charm",
+  "descricao": "Has a 30% chance of infatuating attacking Pokémon on contact."
+ },
+ "damp": {
+  "nome": "damp",
+  "descricao": "Prevents Self-Destruct, Explosion, and Aftermath from working while the Pokémon is in battle."
+ },
+ "dancer": {
+  "nome": "dancer",
+  "descricao": "Whenever another Pokémon uses a dance move, this Pokémon will use the same move immediately afterwards."
+ },
+ "dark-aura": {
+  "nome": "dark-aura",
+  "descricao": "Strengthens Dark moves to 1.33× their power for all friendly and opposing Pokémon."
+ },
+ "dauntless-shield": {
+  "nome": "dauntless-shield",
+  "descricao": "Boosts Defense in battle."
+ },
+ "dazzling": {
+  "nome": "dazzling",
+  "descricao": "Opposing Pokémon cannot use priority attacks."
+ },
+ "defeatist": {
+  "nome": "defeatist",
+  "descricao": "Halves Attack and Special Attack at 50% max HP or less."
+ },
+ "defiant": {
+  "nome": "defiant",
+  "descricao": "Raises Attack two stages upon having any stat lowered."
+ },
+ "disguise": {
+  "nome": "disguise",
+  "descricao": "Prevents the first instance of battle damage."
+ },
+ "download": {
+  "nome": "download",
+  "descricao": "Raises the attack stat corresponding to the opponents' weaker defense one stage upon entering battle."
+ },
+ "dragons-maw": {
+  "nome": "dragons-maw",
+  "descricao": "Powers up Dragon-type moves."
+ },
+ "drizzle": {
+  "nome": "drizzle",
+  "descricao": "Summons rain that lasts indefinitely upon entering battle."
+ },
+ "drought": {
+  "nome": "drought",
+  "descricao": "Summons strong sunlight that lasts indefinitely upon entering battle."
+ },
+ "dry-skin": {
+  "nome": "dry-skin",
+  "descricao": "Causes 1/8 max HP in damage each turn during strong sunlight, but heals for 1/8 max HP during rain.  Increases damage from Fire moves to 1.25×, but absorbs Water moves, healing for 1/4 max HP."
+ },
+ "early-bird": {
+  "nome": "early-bird",
+  "descricao": "Makes sleep pass twice as quickly."
+ },
+ "earth-eater": {
+  "nome": "earth-eater",
+  "descricao": "Restores HP when hit by a Ground-type move."
+ },
+ "effect-spore": {
+  "nome": "effect-spore",
+  "descricao": "Has a 30% chance of inflcting either paralysis, poison, or sleep on attacking Pokémon on contact."
+ },
+ "electric-surge": {
+  "nome": "electric-surge",
+  "descricao": "When this Pokémon enters battle, it changes the terrain to Electric Terrain."
+ },
+ "electromorphosis": {
+  "nome": "electromorphosis",
+  "descricao": "When hit by an attack, the power of the next Electric-type move it uses is doubled."
+ },
+ "emergency-exit": {
+  "nome": "emergency-exit",
+  "descricao": "This Pokémon automatically switches out when its HP drops below half."
+ },
+ "fairy-aura": {
+  "nome": "fairy-aura",
+  "descricao": "Strengthens Fairy moves to 1.33× their power for all friendly and opposing Pokémon."
+ },
+ "filter": {
+  "nome": "filter",
+  "descricao": "Decreases damage taken from super-effective moves by 1/4."
+ },
+ "flame-body": {
+  "nome": "flame-body",
+  "descricao": "Has a 30% chance of burning attacking Pokémon on contact."
+ },
+ "flare-boost": {
+  "nome": "flare-boost",
+  "descricao": "Increases Special Attack to 1.5× when burned."
+ },
+ "flash-fire": {
+  "nome": "flash-fire",
+  "descricao": "Protects against Fire moves.  Once one has been blocked, the Pokémon's own Fire moves inflict 1.5× damage until it leaves battle."
+ },
+ "flower-gift": {
+  "nome": "flower-gift",
+  "descricao": "Increases friendly Pokémon's Attack and Special Defense to 1.5× during strong sunlight."
+ },
+ "flower-veil": {
+  "nome": "flower-veil",
+  "descricao": "Protects friendly Grass Pokémon from having their stats lowered by other Pokémon."
+ },
+ "fluffy": {
+  "nome": "fluffy",
+  "descricao": "Damage from contact moves is halved.  Damage from Fire moves is doubled."
+ },
+ "forecast": {
+  "nome": "forecast",
+  "descricao": "Changes Castform's type and form to match the weather."
+ },
+ "forewarn": {
+  "nome": "forewarn",
+  "descricao": "Reveals the opponents' strongest move upon entering battle."
+ },
+ "friend-guard": {
+  "nome": "friend-guard",
+  "descricao": "Decreases all direct damage taken by friendly Pokémon to 0.75×."
+ },
+ "frisk": {
+  "nome": "frisk",
+  "descricao": "Reveals an opponent's held item upon entering battle."
+ },
+ "full-metal-body": {
+  "nome": "full-metal-body",
+  "descricao": "Other Pokémon cannot lower this Pokémon's stats."
+ },
+ "fur-coat": {
+  "nome": "fur-coat",
+  "descricao": "Halves damage from physical attacks."
+ },
+ "gale-wings": {
+  "nome": "gale-wings",
+  "descricao": "Raises Flying moves' priority by one stage."
+ },
+ "gluttony": {
+  "nome": "gluttony",
+  "descricao": "Makes the Pokémon eat any held Berry triggered by low HP below 1/2 its max HP."
+ },
+ "good-as-gold": {
+  "nome": "good-as-gold",
+  "descricao": "Gives immunity to status moves."
+ },
+ "gooey": {
+  "nome": "gooey",
+  "descricao": "Lowers attacking Pokémon's Speed by one stage on contact."
+ },
+ "grass-pelt": {
+  "nome": "grass-pelt",
+  "descricao": "Boosts Defense while Grassy Terrain is in effect."
+ },
+ "grassy-surge": {
+  "nome": "grassy-surge",
+  "descricao": "When this Pokémon enters battle, it changes the terrain to Grassy Terrain."
+ },
+ "grim-neigh": {
+  "nome": "grim-neigh",
+  "descricao": "Boosts Special Attack after knocking out a Pokémon."
+ },
+ "guard-dog": {
+  "nome": "guard-dog",
+  "descricao": "Boosts Attack if intimidated, and prevents being forced to switch out."
+ },
+ "gulp-missile": {
+  "nome": "gulp-missile",
+  "descricao": "If a Cramorant with Gulp Missile uses Surf or Dive, it catches prey and changes its form depending on its remaining HP."
+ },
+ "guts": {
+  "nome": "guts",
+  "descricao": "Increases Attack to 1.5× with a major status ailment."
+ },
+ "hadron-engine": {
+  "nome": "hadron-engine",
+  "descricao": "Creates an Electric Terrain when entering battle, and boosts Special Attack while active."
+ },
+ "harvest": {
+  "nome": "harvest",
+  "descricao": "Has a 50% chance of restoring a used Berry after each turn if the Pokémon has held no items in the meantime."
+ },
+ "healer": {
+  "nome": "healer",
+  "descricao": "Has a 30% chance of curing each adjacent ally of any major status ailment after each turn."
+ },
+ "heatproof": {
+  "nome": "heatproof",
+  "descricao": "Halves damage from Fire moves and burns."
+ },
+ "heavy-metal": {
+  "nome": "heavy-metal",
+  "descricao": "Doubles the Pokémon's weight."
+ },
+ "honey-gather": {
+  "nome": "honey-gather",
+  "descricao": "The Pokémon may pick up Honey after battle."
+ },
+ "hospitality": {
+  "nome": "hospitality",
+  "descricao": "When a Pokémon with Hospitality enters a battle, it restores HP for an ally by 25%."
+ },
+ "huge-power": {
+  "nome": "huge-power",
+  "descricao": "Doubles Attack in battle."
+ },
+ "hunger-switch": {
+  "nome": "hunger-switch",
+  "descricao": "Causes Morpeko to change its form each turn, alternating between Full Belly Mode and Hangry Mode"
+ },
+ "hustle": {
+  "nome": "hustle",
+  "descricao": "Strengthens physical moves to inflict 1.5× damage, but decreases their accuracy to 0.8×."
+ },
+ "hydration": {
+  "nome": "hydration",
+  "descricao": "Cures any major status ailment after each turn during rain."
+ },
+ "hyper-cutter": {
+  "nome": "hyper-cutter",
+  "descricao": "Prevents Attack from being lowered by other Pokémon."
+ },
+ "ice-body": {
+  "nome": "ice-body",
+  "descricao": "Heals for 1/16 max HP after each turn during hail.  Protects against hail damage."
+ },
+ "ice-face": {
+  "nome": "ice-face",
+  "descricao": "The Pokémon’s ice head can take a physical attack as a substitute, but the attack also changes the Pokémon’s appearance. The ice will be restored when it snows."
+ },
+ "ice-scales": {
+  "nome": "ice-scales",
+  "descricao": "Halves damage from Special moves."
+ },
+ "illuminate": {
+  "nome": "illuminate",
+  "descricao": "Doubles the wild encounter rate."
+ },
+ "illusion": {
+  "nome": "illusion",
+  "descricao": "Takes the appearance of the last conscious party Pokémon upon being sent out until hit by a damaging move."
+ },
+ "immunity": {
+  "nome": "immunity",
+  "descricao": "Prevents poison."
+ },
+ "imposter": {
+  "nome": "imposter",
+  "descricao": "Transforms upon entering battle."
+ },
+ "infiltrator": {
+  "nome": "infiltrator",
+  "descricao": "Bypasses Light Screen, Reflect, and Safeguard."
+ },
+ "innards-out": {
+  "nome": "innards-out",
+  "descricao": "When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining."
+ },
+ "inner-focus": {
+  "nome": "inner-focus",
+  "descricao": "Prevents flinching."
+ },
+ "insomnia": {
+  "nome": "insomnia",
+  "descricao": "Prevents sleep."
+ },
+ "intimidate": {
+  "nome": "intimidate",
+  "descricao": "Lowers opponents' Attack one stage upon entering battle."
+ },
+ "intrepid-sword": {
+  "nome": "intrepid-sword",
+  "descricao": "Boosts Attack in battle."
+ },
+ "iron-barbs": {
+  "nome": "iron-barbs",
+  "descricao": "Damages attacking Pokémon for 1/8 their max HP on contact."
+ },
+ "iron-fist": {
+  "nome": "iron-fist",
+  "descricao": "Strengthens punch-based moves to 1.2× their power."
+ },
+ "justified": {
+  "nome": "justified",
+  "descricao": "Raises Attack one stage upon taking damage from a Dark move."
+ },
+ "keen-eye": {
+  "nome": "keen-eye",
+  "descricao": "Prevents accuracy from being lowered."
+ },
+ "klutz": {
+  "nome": "klutz",
+  "descricao": "Prevents the Pokémon from using its held item in battle."
+ },
+ "leaf-guard": {
+  "nome": "leaf-guard",
+  "descricao": "Protects against major status ailments during strong sunlight."
+ },
+ "levitate": {
+  "nome": "levitate",
+  "descricao": "Evades Ground moves."
+ },
+ "libero": {
+  "nome": "libero",
+  "descricao": "Libero changes the Pokémon's type to that of its previously used attack."
+ },
+ "light-metal": {
+  "nome": "light-metal",
+  "descricao": "Halves the Pokémon's weight."
+ },
+ "lightning-rod": {
+  "nome": "lightning-rod",
+  "descricao": "Redirects single-target Electric moves to this Pokémon where possible.  Absorbs Electric moves, raising Special Attack one stage."
+ },
+ "limber": {
+  "nome": "limber",
+  "descricao": "Prevents paralysis."
+ },
+ "lingering-aroma": {
+  "nome": "lingering-aroma",
+  "descricao": "Contact changes the attacker's Ability to Lingering Aroma."
+ },
+ "liquid-ooze": {
+  "nome": "liquid-ooze",
+  "descricao": "Damages opponents using leeching moves for as much as they would heal."
+ },
+ "liquid-voice": {
+  "nome": "liquid-voice",
+  "descricao": "Sound-based moves become Water-type."
+ },
+ "long-reach": {
+  "nome": "long-reach",
+  "descricao": "This Pokémon's moves do not make contact."
+ },
+ "magic-bounce": {
+  "nome": "magic-bounce",
+  "descricao": "Reflects most non-damaging moves back at their user."
+ },
+ "magic-guard": {
+  "nome": "magic-guard",
+  "descricao": "Protects against damage not directly caused by a move."
+ },
+ "magician": {
+  "nome": "magician",
+  "descricao": "Steals the target's held item when the bearer uses a damaging move."
+ },
+ "magma-armor": {
+  "nome": "magma-armor",
+  "descricao": "Prevents freezing."
+ },
+ "magnet-pull": {
+  "nome": "magnet-pull",
+  "descricao": "Prevents Steel opponents from fleeing or switching out."
+ },
+ "marvel-scale": {
+  "nome": "marvel-scale",
+  "descricao": "Increases Defense to 1.5× with a major status ailment."
+ },
+ "mega-launcher": {
+  "nome": "mega-launcher",
+  "descricao": "Strengthens aura and pulse moves to 1.5× their power."
+ },
+ "merciless": {
+  "nome": "merciless",
+  "descricao": "This Pokémon's moves critical hit against poisoned targets."
+ },
+ "minus": {
+  "nome": "minus",
+  "descricao": "Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus."
+ },
+ "mirror-armor": {
+  "nome": "mirror-armor",
+  "descricao": "Reflects any stat-lowering effects."
+ },
+ "misty-surge": {
+  "nome": "misty-surge",
+  "descricao": "When this Pokémon enters battle, it changes the terrain to Misty Terrain."
+ },
+ "mold-breaker": {
+  "nome": "mold-breaker",
+  "descricao": "Bypasses targets' abilities if they could hinder or prevent a move."
+ },
+ "moody": {
+  "nome": "moody",
+  "descricao": "Raises a random stat two stages and lowers another one stage after each turn."
+ },
+ "motor-drive": {
+  "nome": "motor-drive",
+  "descricao": "Absorbs Electric moves, raising Speed one stage."
+ },
+ "moxie": {
+  "nome": "moxie",
+  "descricao": "Raises Attack one stage upon KOing a Pokémon."
+ },
+ "multiscale": {
+  "nome": "multiscale",
+  "descricao": "Halves damage taken from full HP."
+ },
+ "multitype": {
+  "nome": "multitype",
+  "descricao": "Changes Arceus's type and form to match its held Plate."
+ },
+ "mummy": {
+  "nome": "mummy",
+  "descricao": "Changes attacking Pokémon's abilities to Mummy on contact."
+ },
+ "mycelium-might": {
+  "nome": "mycelium-might",
+  "descricao": "Status moves go last, but are not affected by the opponent's ability."
+ },
+ "natural-cure": {
+  "nome": "natural-cure",
+  "descricao": "Cures any major status ailment upon switching out."
+ },
+ "neutralizing-gas": {
+  "nome": "neutralizing-gas",
+  "descricao": "Neutralizes abilities of all Pokémon in battle."
+ },
+ "no-guard": {
+  "nome": "no-guard",
+  "descricao": "Ensures all moves used by and against the Pokémon hit."
+ },
+ "normalize": {
+  "nome": "normalize",
+  "descricao": "Makes the Pokémon's moves all act Normal-type."
+ },
+ "oblivious": {
+  "nome": "oblivious",
+  "descricao": "Prevents infatuation and protects against Captivate."
+ },
+ "opportunist": {
+  "nome": "opportunist",
+  "descricao": "Copies stat boosts by the opponent."
+ },
+ "orichalcum-pulse": {
+  "nome": "orichalcum-pulse",
+  "descricao": "Turns the sunlight harsh when entering battle, and boosts Attack while active."
+ },
+ "overcoat": {
+  "nome": "overcoat",
+  "descricao": "Protects against damage from weather."
+ },
+ "overgrow": {
+  "nome": "overgrow",
+  "descricao": "Strengthens Grass moves to inflict 1.5× damage at 1/3 max HP or less."
+ },
+ "own-tempo": {
+  "nome": "own-tempo",
+  "descricao": "Prevents confusion."
+ },
+ "perish-body": {
+  "nome": "perish-body",
+  "descricao": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle."
+ },
+ "pickpocket": {
+  "nome": "pickpocket",
+  "descricao": "Steals attacking Pokémon's held items on contact."
+ },
+ "pickup": {
+  "nome": "pickup",
+  "descricao": "Picks up other Pokémon's used and Flung held items.  May also pick up an item after battle."
+ },
+ "pixilate": {
+  "nome": "pixilate",
+  "descricao": "Turns the bearer's Normal moves into Fairy moves and strengthens them to 1.3× their power."
+ },
+ "plus": {
+  "nome": "plus",
+  "descricao": "Increases Special Attack to 1.5× when a friendly Pokémon has Plus or Minus."
+ },
+ "poison-heal": {
+  "nome": "poison-heal",
+  "descricao": "Heals for 1/8 max HP after each turn when poisoned in place of damage."
+ },
+ "poison-point": {
+  "nome": "poison-point",
+  "descricao": "Has a 30% chance of poisoning attacking Pokémon on contact."
+ },
+ "poison-puppeteer": {
+  "nome": "poison-puppeteer",
+  "descricao": "Pokémon poisoned by Pecharunt's moves will also become confused."
+ },
+ "poison-touch": {
+  "nome": "poison-touch",
+  "descricao": "Has a 30% chance of poisoning target Pokémon upon contact."
+ },
+ "power-spot": {
+  "nome": "power-spot",
+  "descricao": "Just being next to the Pokémon powers up moves."
+ },
+ "prankster": {
+  "nome": "prankster",
+  "descricao": "Raises non-damaging moves' priority by one stage."
+ },
+ "pressure": {
+  "nome": "pressure",
+  "descricao": "Increases the PP cost of moves targetting the Pokémon by one."
+ },
+ "prism-armor": {
+  "nome": "prism-armor",
+  "descricao": "Reduces super-effective damage to 0.75×."
+ },
+ "propeller-tail": {
+  "nome": "propeller-tail",
+  "descricao": "Ignores moves and abilities that draw in moves."
+ },
+ "protean": {
+  "nome": "protean",
+  "descricao": "Changes the bearer's type to match each move it uses."
+ },
+ "protosynthesis": {
+  "nome": "protosynthesis",
+  "descricao": "Raises highest stat in harsh sunlight, or if holding Booster Energy."
+ },
+ "psychic-surge": {
+  "nome": "psychic-surge",
+  "descricao": "When this Pokémon enters battle, it changes the terrain to Psychic Terrain."
+ },
+ "punk-rock": {
+  "nome": "punk-rock",
+  "descricao": "Boosts sound-based moves and halves damage from the same moves."
+ },
+ "pure-power": {
+  "nome": "pure-power",
+  "descricao": "Doubles Attack in battle."
+ },
+ "purifying-salt": {
+  "nome": "purifying-salt",
+  "descricao": "Protects from status conditions and halves damage from Ghost-type moves."
+ },
+ "quark-drive": {
+  "nome": "quark-drive",
+  "descricao": "Raises highest stat on Electric Terrain, or if holding Booster Energy."
+ },
+ "queenly-majesty": {
+  "nome": "queenly-majesty",
+  "descricao": "Opposing Pokémon cannot use priority attacks."
+ },
+ "quick-feet": {
+  "nome": "quick-feet",
+  "descricao": "Increases Speed to 1.5× with a major status ailment."
+ },
+ "rain-dish": {
+  "nome": "rain-dish",
+  "descricao": "Heals for 1/16 max HP after each turn during rain."
+ },
+ "rattled": {
+  "nome": "rattled",
+  "descricao": "Raises Speed one stage upon being hit by a Dark, Ghost, or Bug move."
+ },
+ "receiver": {
+  "nome": "receiver",
+  "descricao": "When an ally faints, this Pokémon gains its Ability."
+ },
+ "reckless": {
+  "nome": "reckless",
+  "descricao": "Strengthens recoil moves to 1.2× their power."
+ },
+ "refrigerate": {
+  "nome": "refrigerate",
+  "descricao": "Turns the bearer's Normal moves into Ice moves and strengthens them to 1.3× their power."
+ },
+ "regenerator": {
+  "nome": "regenerator",
+  "descricao": "Heals for 1/3 max HP upon switching out."
+ },
+ "ripen": {
+  "nome": "ripen",
+  "descricao": "Doubles the effect of berries."
+ },
+ "rivalry": {
+  "nome": "rivalry",
+  "descricao": "Increases damage inflicted to 1.25× against Pokémon of the same gender, but decreases damage to 0.75× against the opposite gender."
+ },
+ "rks-system": {
+  "nome": "rks-system",
+  "descricao": "Changes this Pokémon's type to match its held Memory."
+ },
+ "rock-head": {
+  "nome": "rock-head",
+  "descricao": "Protects against recoil damage."
+ },
+ "rocky-payload": {
+  "nome": "rocky-payload",
+  "descricao": "Powers up Rock-type moves."
+ },
+ "rough-skin": {
+  "nome": "rough-skin",
+  "descricao": "Damages attacking Pokémon for 1/8 their max HP on contact."
+ },
+ "run-away": {
+  "nome": "run-away",
+  "descricao": "Ensures success fleeing from wild battles."
+ },
+ "sand-force": {
+  "nome": "sand-force",
+  "descricao": "Strengthens Rock, Ground, and Steel moves to 1.3× their power during a sandstorm.  Protects against sandstorm damage."
+ },
+ "sand-rush": {
+  "nome": "sand-rush",
+  "descricao": "Doubles Speed during a sandstorm.  Protects against sandstorm damage."
+ },
+ "sand-spit": {
+  "nome": "sand-spit",
+  "descricao": "Creates a sandstorm when hit by an attack."
+ },
+ "sand-stream": {
+  "nome": "sand-stream",
+  "descricao": "Summons a sandstorm that lasts indefinitely upon entering battle."
+ },
+ "sand-veil": {
+  "nome": "sand-veil",
+  "descricao": "Increases evasion to 1.25× during a sandstorm.  Protects against sandstorm damage."
+ },
+ "sap-sipper": {
+  "nome": "sap-sipper",
+  "descricao": "Absorbs Grass moves, raising Attack one stage."
+ },
+ "schooling": {
+  "nome": "schooling",
+  "descricao": "Wishiwashi becomes Schooling Form when its HP is 25% or higher."
+ },
+ "scrappy": {
+  "nome": "scrappy",
+  "descricao": "Lets the Pokémon's Normal and Fighting moves hit Ghost Pokémon."
+ },
+ "screen-cleaner": {
+  "nome": "screen-cleaner",
+  "descricao": "Nullifies effects of Light Screen, Reflect, and Aurora Veil."
+ },
+ "seed-sower": {
+  "nome": "seed-sower",
+  "descricao": "Turns the ground into Grassy Terrain when the Pokémon is hit by an attack."
+ },
+ "serene-grace": {
+  "nome": "serene-grace",
+  "descricao": "Doubles the chance of moves' extra effects occurring."
+ },
+ "shadow-shield": {
+  "nome": "shadow-shield",
+  "descricao": "When this Pokémon has full HP, regular damage from moves is halved."
+ },
+ "shadow-tag": {
+  "nome": "shadow-tag",
+  "descricao": "Prevents opponents from fleeing or switching out."
+ },
+ "sharpness": {
+  "nome": "sharpness",
+  "descricao": "Powers up slicing moves."
+ },
+ "shed-skin": {
+  "nome": "shed-skin",
+  "descricao": "Has a 33% chance of curing any major status ailment after each turn."
+ },
+ "sheer-force": {
+  "nome": "sheer-force",
+  "descricao": "Strengthens moves with extra effects to 1.3× their power, but prevents their extra effects."
+ },
+ "shell-armor": {
+  "nome": "shell-armor",
+  "descricao": "Protects against critical hits."
+ },
+ "shield-dust": {
+  "nome": "shield-dust",
+  "descricao": "Protects against incoming moves' extra effects."
+ },
+ "shields-down": {
+  "nome": "shields-down",
+  "descricao": "Transforms this Minior between Core Form and Meteor Form.  Prevents major status ailments and drowsiness while in Meteor Form."
+ },
+ "simple": {
+  "nome": "simple",
+  "descricao": "Doubles the Pokémon's stat modifiers.  These doubled modifiers are still capped at -6 or 6 stages."
+ },
+ "skill-link": {
+  "nome": "skill-link",
+  "descricao": "Extends two-to-five-hit moves and Triple Kick to their full length every time."
+ },
+ "slow-start": {
+  "nome": "slow-start",
+  "descricao": "Halves Attack and Speed for five turns upon entering battle."
+ },
+ "slush-rush": {
+  "nome": "slush-rush",
+  "descricao": "During Hail, this Pokémon has double Speed."
+ },
+ "sniper": {
+  "nome": "sniper",
+  "descricao": "Strengthens critical hits to inflict 3× damage rather than 2×."
+ },
+ "snow-cloak": {
+  "nome": "snow-cloak",
+  "descricao": "Increases evasion to 1.25× during hail.  Protects against hail damage."
+ },
+ "snow-warning": {
+  "nome": "snow-warning",
+  "descricao": "Summons hail that lasts indefinitely upon entering battle."
+ },
+ "solar-power": {
+  "nome": "solar-power",
+  "descricao": "Increases Special Attack to 1.5× but costs 1/8 max HP after each turn during strong sunlight."
+ },
+ "solid-rock": {
+  "nome": "solid-rock",
+  "descricao": "Decreases damage taken from super-effective moves by 1/4."
+ },
+ "soul-heart": {
+  "nome": "soul-heart",
+  "descricao": "This Pokémon's Special Attack rises by one stage every time any Pokémon faints."
+ },
+ "soundproof": {
+  "nome": "soundproof",
+  "descricao": "Protects against sound-based moves."
+ },
+ "speed-boost": {
+  "nome": "speed-boost",
+  "descricao": "Raises Speed one stage after each turn."
+ },
+ "stakeout": {
+  "nome": "stakeout",
+  "descricao": "This Pokémon's moves have double power against Pokémon that switched in this turn."
+ },
+ "stall": {
+  "nome": "stall",
+  "descricao": "Makes the Pokémon move last within its move's priority bracket."
+ },
+ "stalwart": {
+  "nome": "stalwart",
+  "descricao": "Ignores moves and abilities that draw in moves."
+ },
+ "stamina": {
+  "nome": "stamina",
+  "descricao": "Raises this Pokémon's Defense by one stage when it takes damage from a move."
+ },
+ "stance-change": {
+  "nome": "stance-change",
+  "descricao": "Changes Aegislash to Blade Forme before using a damaging move, or Shield Forme before using King’s Shield."
+ },
+ "static": {
+  "nome": "static",
+  "descricao": "Has a 30% chance of paralyzing attacking Pokémon on contact."
+ },
+ "steadfast": {
+  "nome": "steadfast",
+  "descricao": "Raises Speed one stage upon flinching."
+ },
+ "steam-engine": {
+  "nome": "steam-engine",
+  "descricao": "Boosts the Speed stat drastically when the Pokémon is hit by a Fire- or Water-type move."
+ },
+ "steelworker": {
+  "nome": "steelworker",
+  "descricao": "This Pokémon's Steel moves have 1.5× power."
+ },
+ "steely-spirit": {
+  "nome": "steely-spirit",
+  "descricao": "Powers up ally Pokémon's Steel-type moves."
+ },
+ "stench": {
+  "nome": "stench",
+  "descricao": "Has a 10% chance of making target Pokémon flinch with each hit."
+ },
+ "sticky-hold": {
+  "nome": "sticky-hold",
+  "descricao": "Prevents a held item from being removed by other Pokémon."
+ },
+ "storm-drain": {
+  "nome": "storm-drain",
+  "descricao": "Redirects single-target Water moves to this Pokémon where possible.  Absorbs Water moves, raising Special Attack one stage."
+ },
+ "strong-jaw": {
+  "nome": "strong-jaw",
+  "descricao": "Strengthens biting moves to 1.5× their power."
+ },
+ "sturdy": {
+  "nome": "sturdy",
+  "descricao": "Prevents being KOed from full HP, leaving 1 HP instead.  Protects against the one-hit KO moves regardless of HP."
+ },
+ "suction-cups": {
+  "nome": "suction-cups",
+  "descricao": "Prevents being forced out of battle by other Pokémon's moves."
+ },
+ "super-luck": {
+  "nome": "super-luck",
+  "descricao": "Raises moves' critical hit rates one stage."
+ },
+ "supersweet-syrup": {
+  "nome": "supersweet-syrup",
+  "descricao": "Once per battle, when a Pokémon with Supersweet Syrup enters the battle, it lowers the evasion stat of all adjacent opponents by one stage. "
+ },
+ "supreme-overlord": {
+  "nome": "supreme-overlord",
+  "descricao": "Attack and Special Attack are boosted for each party Pokémon that has been defeated."
+ },
+ "swarm": {
+  "nome": "swarm",
+  "descricao": "Strengthens Bug moves to inflict 1.5× damage at 1/3 max HP or less."
+ },
+ "sweet-veil": {
+  "nome": "sweet-veil",
+  "descricao": "Prevents friendly Pokémon from sleeping."
+ },
+ "swift-swim": {
+  "nome": "swift-swim",
+  "descricao": "Doubles Speed during rain."
+ },
+ "sword-of-ruin": {
+  "nome": "sword-of-ruin",
+  "descricao": "Lowers Defense of all Pokémon except itself."
+ },
+ "symbiosis": {
+  "nome": "symbiosis",
+  "descricao": "Passes the bearer's held item to an ally when the ally uses up its item."
+ },
+ "synchronize": {
+  "nome": "synchronize",
+  "descricao": "Copies burns, paralysis, and poison received onto the Pokémon that inflicted them."
+ },
+ "tablets-of-ruin": {
+  "nome": "tablets-of-ruin",
+  "descricao": "Lowers Attack of all Pokémon except itself."
+ },
+ "tangled-feet": {
+  "nome": "tangled-feet",
+  "descricao": "Doubles evasion when confused."
+ },
+ "technician": {
+  "nome": "technician",
+  "descricao": "Strengthens moves of 60 base power or less to 1.5× their power."
+ },
+ "telepathy": {
+  "nome": "telepathy",
+  "descricao": "Protects against friendly Pokémon's damaging moves."
+ },
+ "tera-shift": {
+  "nome": "tera-shift",
+  "descricao": "When Terapagos enters the battle, it turns into its Terastal Form until the end of the battle. "
+ },
+ "teravolt": {
+  "nome": "teravolt",
+  "descricao": "Bypasses targets' abilities if they could hinder or prevent moves."
+ },
+ "thermal-exchange": {
+  "nome": "thermal-exchange",
+  "descricao": "Raises Attack when hit by a Fire-type move. Cannot be burned."
+ },
+ "thick-fat": {
+  "nome": "thick-fat",
+  "descricao": "Halves damage from Fire and Ice moves."
+ },
+ "tinted-lens": {
+  "nome": "tinted-lens",
+  "descricao": "Doubles damage inflicted with not-very-effective moves."
+ },
+ "torrent": {
+  "nome": "torrent",
+  "descricao": "Strengthens Water moves to inflict 1.5× damage at 1/3 max HP or less."
+ },
+ "tough-claws": {
+  "nome": "tough-claws",
+  "descricao": "Strengthens moves that make contact to 1.33× their power."
+ },
+ "toxic-boost": {
+  "nome": "toxic-boost",
+  "descricao": "Increases Attack to 1.5× when poisoned."
+ },
+ "toxic-chain": {
+  "nome": "toxic-chain",
+  "descricao": "May cause bad poisoning when the Pokémon hits an opponent with a move."
+ },
+ "toxic-debris": {
+  "nome": "toxic-debris",
+  "descricao": "Scatters poison spikes at the feet of the opposing team when the Pokémon takes damage from physical moves."
+ },
+ "trace": {
+  "nome": "trace",
+  "descricao": "Copies an opponent's ability upon entering battle."
+ },
+ "transistor": {
+  "nome": "transistor",
+  "descricao": "Powers up Electric-type moves."
+ },
+ "triage": {
+  "nome": "triage",
+  "descricao": "This Pokémon's healing moves have their priority increased by 3."
+ },
+ "truant": {
+  "nome": "truant",
+  "descricao": "Skips every second turn."
+ },
+ "turboblaze": {
+  "nome": "turboblaze",
+  "descricao": "Bypasses targets' abilities if they could hinder or prevent moves."
+ },
+ "unaware": {
+  "nome": "unaware",
+  "descricao": "Ignores other Pokémon's stat modifiers for damage and accuracy calculation."
+ },
+ "unburden": {
+  "nome": "unburden",
+  "descricao": "Doubles Speed upon using or losing a held item."
+ },
+ "unnerve": {
+  "nome": "unnerve",
+  "descricao": "Prevents opposing Pokémon from eating held Berries."
+ },
+ "unseen-fist": {
+  "nome": "unseen-fist",
+  "descricao": "Contact moves can strike through Protect/Detect."
+ },
+ "vessel-of-ruin": {
+  "nome": "vessel-of-ruin",
+  "descricao": "Lowers Special Attack of all Pokémon except itself."
+ },
+ "victory-star": {
+  "nome": "victory-star",
+  "descricao": "Increases moves' accuracy to 1.1× for friendly Pokémon."
+ },
+ "vital-spirit": {
+  "nome": "vital-spirit",
+  "descricao": "Prevents sleep."
+ },
+ "volt-absorb": {
+  "nome": "volt-absorb",
+  "descricao": "Absorbs Electric moves, healing for 1/4 max HP."
+ },
+ "wandering-spirit": {
+  "nome": "wandering-spirit",
+  "descricao": "Swaps abilities with opponents on contact."
+ },
+ "water-absorb": {
+  "nome": "water-absorb",
+  "descricao": "Absorbs Water moves, healing for 1/4 max HP."
+ },
+ "water-bubble": {
+  "nome": "water-bubble",
+  "descricao": "Halves damage from Fire moves, doubles damage of Water moves, and prevents burns."
+ },
+ "water-compaction": {
+  "nome": "water-compaction",
+  "descricao": "Raises this Pokémon's Defense by two stages when it's hit by a Water move."
+ },
+ "water-veil": {
+  "nome": "water-veil",
+  "descricao": "Prevents burns."
+ },
+ "weak-armor": {
+  "nome": "weak-armor",
+  "descricao": "Raises Speed and lowers Defense by one stage each upon being hit by a physical move."
+ },
+ "well-baked-body": {
+  "nome": "well-baked-body",
+  "descricao": "Immune to Fire-type moves, and Defense is sharply boosted."
+ },
+ "white-smoke": {
+  "nome": "white-smoke",
+  "descricao": "Prevents stats from being lowered by other Pokémon."
+ },
+ "wimp-out": {
+  "nome": "wimp-out",
+  "descricao": "This Pokémon automatically switches out when its HP drops below half."
+ },
+ "wind-power": {
+  "nome": "wind-power",
+  "descricao": "When hit by a wind move, the power of the next Electric-type move it uses is doubled."
+ },
+ "wind-rider": {
+  "nome": "wind-rider",
+  "descricao": "Gives immunity to wind moves, and causes the Pokémon's Attack to increase by one stage when hit by one."
+ },
+ "wonder-guard": {
+  "nome": "wonder-guard",
+  "descricao": "Protects against damaging moves that are not super effective."
+ },
+ "wonder-skin": {
+  "nome": "wonder-skin",
+  "descricao": "Lowers incoming non-damaging moves' base accuracy to exactly 50%."
+ },
+ "zen-mode": {
+  "nome": "zen-mode",
+  "descricao": "Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise."
+ },
+ "zero-to-hero": {
+  "nome": "zero-to-hero",
+  "descricao": "Transforms into its Hero Form when switching out."
+ }
+}
