@@ -235,8 +235,10 @@ def pagina_graficos(f):
 
     status = st.selectbox("Ranking por status", [*ROT, "Total"], key="rank_status")
     top = f.nlargest(10, status).sort_values(status)
-    plotar(px.bar(top, x=status, y="nome", orientation="h", color="tipo1", color_discrete_map=CORES_TIPOS,
-                  title=f"Top 10 em {status}"))
+    fig = px.bar(top, x=status, y="nome", orientation="h", color="tipo1", color_discrete_map=CORES_TIPOS,
+                 title=f"Top 10 em {status}")
+    fig.update_yaxes(categoryorder="array", categoryarray=top["nome"].tolist())
+    plotar(fig)
 
 
 #Mostra a comparação de status de dois Pokémon
