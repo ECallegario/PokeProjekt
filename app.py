@@ -1,5 +1,3 @@
-"""Interface Streamlit: Pokédex, gráficos, comparador, montador de time e batalha."""
-
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -10,23 +8,25 @@ from streamlit import config
 from nucleo import (CORES_TIPOS, ITENS, NATUREZAS, ORDEM_STATUS, ROTULOS_STATUS, TIPOS_PT, Acao,
                     BatalhaEquipes, Pokemon, Repositorio, Time, bonito, equipe_aleatoria)
 
-st.set_page_config(page_title="Pokédex", layout="wide", page_icon=str("favicon-16x16.png"))
+st.set_page_config(page_title="Poké Pojekt", layout="wide", page_icon=str("favicon-16x16.png"))
 
 SS = st.session_state
 ROT = [ROTULOS_STATUS[k] for k in ORDEM_STATUS]
 
-# Mantém o estado dos campos quando a página deles não está sendo desenhada
+#Mantém o estado dos campos quando a página deles não está sendo desenhada
 for _k in list(SS):
     if isinstance(_k, str) and _k.startswith(("f_", "t1_", "t2_", "slot_", "hab_", "cmp_", "eq_", "rank_", "mont_")):
         SS[_k] = SS[_k]
 
 
 @st.cache_resource
+#Carrega o repositório de dados
 def carregar_repo():
     return Repositorio()
 
 
 @st.cache_data
+#Carrega o dataframe com os dados dos Pokémon
 def carregar_df():
     return carregar_repo().dataframe()
 
@@ -36,19 +36,19 @@ IDS = df["id"].tolist()
 NOMES = dict(zip(df["id"], df["nome"]))
 TOTAL_MIN, TOTAL_MAX = int(df["Total"].min()), int(df["Total"].max())
 
-# valores iniciais dos campos (widgets com chave não recebem valor padrão)
+#Valores iniciais dos campos (widgets com chave não recebem valor padrão)
 for _chave, _valor in {"f_faixa": (TOTAL_MIN, TOTAL_MAX), "rank_status": "Total", "cmp_a": IDS[5], "cmp_b": IDS[8],
                        "mont_total": 450, "eq_aleat": True, "eq_tam1": 3, "eq_tam2": 3,
                        "eq_fase": "montagem"}.items():
     SS.setdefault(_chave, _valor)
 
 
-# ======================= TEMAS =======================
+#Temas do Streamlit e cores dos gráficos Plotly
 TEMAS = {
     "Azul e verde": dict(
         base="light", paleta=["#8ea4d2", "#6279b8", "#49516f", "#496f5d", "#4c9f70"],
         bg="#ffffff", sec="#e9eef8", texto="#49516f", primaria="#4c9f70",
-        lateral=("#49516f", "#6279b8", "#ffffff", "#8ea4d2"),   # fundo, secundário, texto, destaque
+        lateral=("#49516f", "#6279b8", "#ffffff", "#8ea4d2"),
         grafico=["#6279b8", "#4c9f70", "#8ea4d2", "#496f5d", "#49516f"]),
     "Pêssego": dict(
         base="light", paleta=["#ffcdb2", "#ffb4a2", "#e5989b", "#b5838d", "#6d6875"],
@@ -75,11 +75,10 @@ TEMAS = {
 
 @st.cache_resource
 def _tema_aplicado():
-    return {"nome": None}   # vive enquanto o servidor do Streamlit estiver rodando
+    return {"nome": None}   #Vive enquanto o servidor do Streamlit estiver rodando
 
 
 def aplicar_tema(nome):
-    """Pinta os gráficos (template Plotly) e troca o tema nativo do Streamlit."""
     t = TEMAS[nome]
     r, g, b = (int(t["texto"][i:i + 2], 16) for i in (1, 3, 5))
     grade = f"rgba({r},{g},{b},0.18)"
@@ -105,13 +104,12 @@ def aplicar_tema(nome):
             try:
                 config.set_option(chave, valor)
             except RuntimeError:
-                pass          # opção inexistente nessa versão do Streamlit
+                pass
         estado["nome"] = nome
-        st.rerun()            # recarrega para o navegador receber o tema novo
+        st.rerun()
 
 
 def seletor_tema():
-    """Mini aba no canto superior direito. Devolve o nome do tema escolhido."""
     with st.popover("Tema", icon=":material/palette:", width="stretch"):
         nome = st.selectbox("Paleta de cores", list(TEMAS), key="tema")
         st.markdown("".join(
@@ -120,21 +118,17 @@ def seletor_tema():
             for c in TEMAS[nome]["paleta"]), unsafe_allow_html=True)
     return nome
 
-
-# ======================= COMPONENTES =======================
+#Funções pequenas reutilizadas em vários lugares
 def fmt(i):
     return f"#{i:04d} {NOMES[i]}"
-
 
 def badges(tipos):
     return "".join(
         f"<span style='background:{CORES_TIPOS.get(t, '#777')};color:white;padding:2px 12px;"
         f"border-radius:12px;margin-right:6px;font-size:0.9em'>{t.title()}</span>" for t in tipos)
 
-
 def plotar(fig):
-    st.plotly_chart(fig, theme=None, width="stretch")   # theme=None: vale o template da paleta
-
+    st.plotly_chart(fig, theme=None, width="stretch")
 
 def radar(especies):
     fig = go.Figure()
@@ -145,9 +139,8 @@ def radar(especies):
                       showlegend=len(especies) > 1)
     return fig
 
-
+#Desenha o painel de um Pokémon (imagem, nome, nível, tipos, HP, habilidade e item)
 def painel(p, titulo):
-    """Cartão de um Pokémon em batalha: sprite, tipos, barra de HP, habilidade e item."""
     with st.container(border=True):
         st.caption(titulo)
         st.image(p.especie.sprite, width=140)
@@ -165,14 +158,12 @@ def painel(p, titulo):
         if alterados:
             st.caption("Alterações: " + ", ".join(alterados))
 
-
-# ======================= PÁGINA: POKÉDEX =======================
+#Devolve todos os controles ao estado inicial
 def limpar_filtros():
     SS.update(f_busca="", f_tipos=[], f_ger=[], f_lend=False, f_faixa=(TOTAL_MIN, TOTAL_MAX))
 
-
+#Desenha a barra lateral com os filtros e devolve o dataframe filtrado
 def filtros():
-    """Filtros da lateral. Sem nada selecionado, todos aparecem; cada filtro só restringe."""
     sb = st.sidebar
     sb.divider()
     sb.header("Filtros")
@@ -196,7 +187,7 @@ def filtros():
         f = f[f["lendario"]]
     return f[f["Total"].between(*faixa)]
 
-
+#Mostra quantos pokemons passaram pelos filtros e apresenta a tabela
 def pagina_pokedex(f):
     st.caption(f"{len(f)} de {len(df)} Pokémon")
     st.dataframe(f[["sprite", "id", "nome", "tipo1", "tipo2", "geracao", *ROT, "Total"]], hide_index=True,
@@ -221,7 +212,7 @@ def pagina_pokedex(f):
         plotar(radar([e]))
 
 
-# ======================= PÁGINA: GRÁFICOS =======================
+#Mostra gráficos com base nos filtros aplicados
 def pagina_graficos(f):
     if f.empty:
         st.info("Ajuste os filtros para ver os gráficos.")
@@ -248,7 +239,7 @@ def pagina_graficos(f):
                   title=f"Top 10 em {status}"))
 
 
-# ======================= PÁGINA: COMPARAR =======================
+#Mostra a comparação de status de dois Pokémon
 def pagina_comparar():
     ca, cb = st.columns(2)
     ea = repo.especie(int(ca.selectbox("Pokémon A", IDS, format_func=fmt, key="cmp_a")))
@@ -264,14 +255,14 @@ def pagina_comparar():
             st.markdown(f"**{x.nome_exibicao}** " + badges(x.tipos), unsafe_allow_html=True)
 
 
-# ======================= PÁGINA: MONTADOR DE TIME =======================
+#Multiplicadores em símbolos legíveis
 SIMBOLOS = {0.0: "0", 0.25: "¼", 0.5: "½", 1.0: "", 2.0: "2×", 4.0: "4×"}
 
-
+#Usa um símbolo para cada multiplicador, ou o valor seguido de "×" se não for um dos padrões
 def fmt_mult(v):
     return SIMBOLOS.get(v, f"{v:g}×")
 
-
+#Usa uma cor de fundo diferente para cada multiplicador
 def cor_mult(v):
     if v == 0:
         return "background-color:#1f1f1f;color:white"
@@ -285,7 +276,7 @@ def cor_mult(v):
         return "background-color:#e53935;color:white"
     return ""
 
-
+#Cria 6 espaços para escolher Pokémon e suas habilidades, e mostra a análise da equipe
 def pagina_montador():
     st.caption("Escolha até 6 Pokémon e a habilidade de cada um.")
     colunas = st.columns(3)
@@ -305,7 +296,7 @@ def pagina_montador():
     if not membros:
         st.info("Escolha pelo menos um Pokémon para ver a análise.")
         return
-
+    #Mostra a análise da equipe (fraquezas, resistências, cobertura ofensiva e sugestão de próximo membro)
     equipe = Time(repo.tabela_tipos, membros)
     st.markdown("#### Dano recebido por tipo de ataque")
     st.dataframe(equipe.matriz_fraquezas().rename(columns=TIPOS_PT).style.map(cor_mult).format(fmt_mult),
@@ -342,26 +333,24 @@ def pagina_montador():
     st.caption("A sugestão considera só tipos e status, não golpes nem evolução. "
                "Por isso pode sugerir Pokémon que ainda não evoluíram.")
 
-
-# ======================= PÁGINA: BATALHA =======================
+#Constantes
 PADRAO_1 = [6, 9, 3, 25, 130, 149]
 PADRAO_2 = [248, 445, 94, 143, 65, 376]
 DICAS = {0.0: "sem efeito", 0.25: "¼×", 0.5: "½×", 1.0: "1×", 2.0: "2×", 4.0: "4×"}
 
-
+#Nome da natureza e seus efeitos
 def fmt_natureza(n):
     sobe, desce = NATUREZAS[n]
     return f"{bonito(n)} (neutra)" if sobe is None else \
         f"{bonito(n)} (+{ROTULOS_STATUS[sobe]}, −{ROTULOS_STATUS[desce]})"
 
-
+#Mostra o nome do golpe, seu tipo e poder
 def fmt_golpe(nome):
     g = repo.golpe(nome)
     return f"{g.nome_exibicao} ({TIPOS_PT.get(g.tipo, g.tipo)}, poder {g.poder})"
 
-
+#Monta os controles para configurar o pokemon que irá participar da batalha
 def montar_pokemon(prefixo, titulo, id_padrao):
-    """Formulário de um Pokémon (espécie, nível, natureza, habilidade, item, golpes). Devolve o Pokemon."""
     SS.setdefault(f"{prefixo}_esp", id_padrao)
     SS.setdefault(f"{prefixo}_nivel", 50)
     with st.container(border=True):
@@ -385,7 +374,7 @@ def montar_pokemon(prefixo, titulo, id_padrao):
         st.caption(" | ".join(f"{ROTULOS_STATUS[k]} {previa[k]}" for k in ORDEM_STATUS))
     return Pokemon(esp, nivel, natureza, habilidade, item, [repo.golpe(n) for n in golpes])
 
-
+#Cria uma equipe
 def montar_equipe(prefixo, titulo, tamanho, padroes):
     st.markdown(f"#### {titulo}")
     equipe = []
@@ -394,46 +383,44 @@ def montar_equipe(prefixo, titulo, tamanho, padroes):
             equipe.append(montar_pokemon(f"{prefixo}{i}", f"{titulo}, Pokémon {i + 1}", padroes[i]))
     return equipe
 
-
-# ---------- callbacks (rodam antes de a página ser redesenhada) ----------
+#Cria o 'motor' da batalha e guarda no estado da sessão
 def nova_batalha(modo, eq1, eq2, nome1, nome2):
     bat = BatalhaEquipes(repo.tabela_tipos, eq1, eq2, nome1, nome2)
     SS.update(eq_bat=bat, eq_modo=modo, eq_ultimo=list(bat.log), eq_acao_j1=None, eq_fase="batalha")
 
-
+#Escolhe os nomes dos lados e inicia a batalha
 def iniciar(modo, eq1, eq2, tam2):
     nomes = ("Você", "Bot") if modo == "bot" else ("Jogador 1", "Jogador 2")
     nova_batalha(modo, eq1, eq2 or equipe_aleatoria(repo, tam2), *nomes)   # eq2 vazio = sortear o bot
 
-
+#Trata a ação escolhida por um jogador ou pelo bot, e executa o turno
 def agir(acao):
     bat = SS.eq_bat
     if SS.eq_modo == "bot":
         SS.eq_ultimo = bat.executar_turno(acao, bat.escolher_acao_bot(bat.lado2))
-        if bat.lado2 in bat.pendentes:   # o bot escolhe sozinho o substituto
+        if bat.lado2 in bat.pendentes:
             SS.eq_ultimo += bat.substituir(bat.lado2, bat.escolher_substituto_bot(bat.lado2))
     elif SS.eq_acao_j1 is None:
-        SS.eq_acao_j1 = acao             # o jogador 2 ainda vai escolher
+        SS.eq_acao_j1 = acao
     else:
         a1, SS.eq_acao_j1 = SS.eq_acao_j1, None
         SS.eq_ultimo = bat.executar_turno(a1, acao)
 
-
+#Realiza a troca obrigatória do lado indicado
 def substituir(numero_lado, indice):
     bat = SS.eq_bat
     SS.eq_ultimo += bat.substituir(bat.lado1 if numero_lado == 1 else bat.lado2, indice)
 
-
+#Inicia outra batalha com as mesmas equipes
 def revanche():
     bat = SS.eq_bat
     nova_batalha(SS.eq_modo, bat.lado1.pokemons, bat.lado2.pokemons, bat.lado1.nome, bat.lado2.nome)
 
-
+#Inicia a montagem de novas equipes
 def nova_montagem():
     SS.update(eq_fase="montagem", eq_acao_j1=None)
 
-
-# ---------- telas ----------
+#Cria os botões para escolher o próximo Pokémon entre os que ainda estão vivos
 def botoes_reservas(bat, lado, n, chave, callback, args):
     vivos = lado.reservas_vivas()
     colunas = st.columns(min(3, len(vivos)))
@@ -443,7 +430,7 @@ def botoes_reservas(bat, lado, n, chave, callback, args):
                                          key=f"{chave}_{bat.turno}_{n}_{i}", on_click=callback, args=args(i),
                                          width="stretch")
 
-
+#Mostra os botões para escolher a ação do Pokémon ativo (golpe ou troca)
 def menu_acoes(bat, lado):
     n = 1 if lado is bat.lado1 else 2
     p, adv = lado.ativo, bat.outro(lado).ativo
@@ -466,7 +453,7 @@ def menu_acoes(bat, lado):
         st.markdown("**Trocar de Pokémon**")
         botoes_reservas(bat, lado, n, "tr", agir, lambda i: (Acao("trocar", indice=i),))
 
-
+#Desenha a tela da batalha, mostrando os painéis dos Pokémon ativos, as ações disponíveis e o histórico
 def tela_batalha():
     bat = SS.eq_bat
     l1, l2 = bat.lado1, bat.lado2
@@ -504,7 +491,7 @@ def tela_batalha():
     with st.expander("Histórico completo"):
         st.text("\n".join(bat.log))
 
-
+#Decide se deve mostrar a batalha em andamento ou o formulário de montagem
 def pagina_batalha():
     if SS.eq_fase == "batalha":
         tela_batalha()
@@ -536,8 +523,7 @@ def pagina_batalha():
     st.button("Iniciar batalha", type="primary", disabled=bool(faltando), on_click=iniciar,
               args=(modo, eq1, eq2, tam2))
 
-
-# ======================= PRINCIPAL =======================
+#Ponto de entrada da interface: organiza a navegação e decide qual página desenhar
 PAGINAS = ["Pokédex", "Gráficos", "Comparar", "Montador de time", "Batalha"]
 st.sidebar.title("Menu")
 pagina = st.sidebar.radio("Navegação", PAGINAS, key="pagina", label_visibility="collapsed")
