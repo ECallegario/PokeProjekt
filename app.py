@@ -6,7 +6,7 @@ import streamlit as st
 from streamlit import config
 
 from nucleo import (CORES_TIPOS, ITENS, NATUREZAS, ORDEM_STATUS, ROTULOS_STATUS, TIPOS_PT, Acao,
-                    BatalhaEquipes, Pokemon, Repositorio, Time, bonito, equipe_aleatoria)
+                    BatalhaEquipes, Pokemon, Repositorio, Time, bonito, equipe_aleatoria, simular_probabilidade)
 
 st.set_page_config(page_title="Poké Pojekt", layout="wide", page_icon=str("favicon-16x16.png"))
 
@@ -15,7 +15,8 @@ ROT = [ROTULOS_STATUS[k] for k in ORDEM_STATUS]
 
 #Mantém o estado dos campos quando a página deles não está sendo desenhada
 for _k in list(SS):
-    if isinstance(_k, str) and _k.startswith(("f_", "t1_", "t2_", "slot_", "hab_", "cmp_", "eq_", "rank_", "mont_")):
+    if isinstance(_k, str) and _k.startswith(("f_", "t1_", "t2_", "p1_", "p2_", "slot_", "hab_", "cmp_", "eq_",
+                                              "rank_", "mont_", "est_", "prob_")):
         SS[_k] = SS[_k]
 
 
@@ -38,8 +39,9 @@ TOTAL_MIN, TOTAL_MAX = int(df["Total"].min()), int(df["Total"].max())
 
 #Valores iniciais dos campos (widgets com chave não recebem valor padrão)
 for _chave, _valor in {"f_faixa": (TOTAL_MIN, TOTAL_MAX), "rank_status": "Total", "cmp_a": IDS[5], "cmp_b": IDS[8],
-                       "mont_total": 450, "eq_aleat": True, "eq_tam1": 3, "eq_tam2": 3,
-                       "eq_fase": "montagem"}.items():
+                       "mont_total": 450, "eq_aleat": True, "eq_tam1": 3, "eq_tam2": 3, "eq_fase": "montagem",
+                       "est_sub": "Gráficos", "prob_tam1": 3, "prob_tam2": 3, "prob_n": 500, "prob_seed": 2026,
+                       "prob_cache": {}}.items():
     SS.setdefault(_chave, _valor)
 
 
@@ -212,8 +214,8 @@ def pagina_pokedex(f):
         plotar(radar([e]))
 
 
-#Mostra gráficos com base nos filtros aplicados
-def pagina_graficos(f):
+#Seção Gráficos da página Estatística: mostra gráficos com base nos filtros aplicados
+def graficos(f):
     if f.empty:
         st.info("Ajuste os filtros para ver os gráficos.")
         return
@@ -525,11 +527,101 @@ def pagina_batalha():
     st.button("Iniciar batalha", type="primary", disabled=bool(faltando), on_click=iniciar,
               args=(modo, eq1, eq2, tam2))
 
+#Resumo comparável de uma equipe: identifica o resultado que já foi calculado para ela
+def assinatura(equipe):
+    return tuple((p.especie.id, p.nivel, p.natureza, p.habilidade, p.item, tuple(g.nome for g in p.golpes))
+                 for p in equipe)
+
+
+#Formata uma fração como porcentagem com vírgula (0.092 -> 9,2%)
+def pct(x):
+    return f"{x * 100:.1f}%".replace(".", ",")
+
+
+#Mostra o resultado da simulação: rosca de vitórias, métricas, intervalo de 95% e veredito
+def mostrar_probabilidade(r):
+    if r["prob1"] is None:
+        st.warning("Nenhuma batalha terminou dentro do limite de turnos. Revise os golpes dos dois times.")
+        return
+    p, (baixo, alto) = r["prob1"], r["intervalo"]
+    c1, c2 = st.columns(2)
+    with c1:
+        fig = px.pie(names=["Time 1", "Time 2"], values=[r["vitorias1"], r["vitorias2"]], hole=0.55)
+        fig.update_traces(textinfo="percent+label")
+        fig.update_layout(showlegend=False, height=300, margin=dict(l=10, r=10, t=10, b=10))
+        plotar(fig)
+    with c2:
+        st.markdown(f"### Chance de o Time 1 vencer: {pct(p)}")
+        m1, m2 = st.columns(2)
+        m1.metric("Vitórias do Time 1", r["vitorias1"])
+        m2.metric("Vitórias do Time 2", r["vitorias2"])
+        m1.metric("Intervalo de 95%", f"{pct(baixo)} a {pct(alto)}")
+        m2.metric("Turnos por batalha", f"{r['turnos_medios']:.1f}".replace(".", ","))
+        if baixo > 0.5:
+            st.success("O Time 1 é o favorito: o intervalo de 95% fica todo acima de 50%.")
+        elif alto < 0.5:
+            st.error("O Time 2 é o favorito: o intervalo de 95% fica todo abaixo de 50%.")
+        else:
+            st.info("Sem diferença clara: o intervalo inclui 50%. Aumente o número de batalhas para estreitá-lo.")
+    st.caption(f"{r['vitorias1'] + r['vitorias2']} batalhas simuladas com a semente {r['seed']}. A batalha i usa a "
+               "semente (semente + i), então os mesmos times com a mesma semente dão sempre o mesmo resultado. "
+               "Os dois lados jogam como o bot (golpe de maior dano esperado e troca quando em desvantagem), "
+               "então a chance vale para esse estilo de jogo.")
+    if r["sem_fim"]:
+        st.caption(f"{r['sem_fim']} batalhas passaram do limite de turnos e foram descartadas.")
+    if p in (0.0, 1.0):
+        st.caption("Um dos times venceu todas as simulações: a diferença entre eles é grande.")
+
+
+#Seção Probabilidade: monta os dois times e calcula a chance de o Time 1 vencer o Time 2
+def probabilidade():
+    st.caption("Monte os dois times e veja a chance de o Time 1 vencer o Time 2. O app simula várias batalhas entre "
+               "eles. O primeiro Pokémon de cada time começa em campo.")
+    cA, cB = st.columns(2)
+    tam1 = cA.slider("Pokémon no Time 1 (o seu)", 1, 6, key="prob_tam1")
+    tam2 = cB.slider("Pokémon no Time 2 (adversário)", 1, 6, key="prob_tam2")
+    eq1 = montar_equipe("p1_", "Time 1", tam1, PADRAO_1)
+    eq2 = montar_equipe("p2_", "Time 2", tam2, PADRAO_2)
+
+    with st.expander("Opções da simulação"):
+        n = st.slider("Batalhas simuladas", 200, 1000, step=100, key="prob_n")
+        seed = int(st.number_input("Semente (seed)", min_value=0, step=1, key="prob_seed"))
+        st.caption("Mais batalhas dão um intervalo mais estreito, mas demoram mais (times de 6 Pokémon levam "
+                   "cerca de 1 segundo a cada 100 batalhas). Trocar a semente testa outra amostra de sorte.")
+
+    faltando = [f"{t}, Pokémon {i + 1}" for t, eq in (("Time 1", eq1), ("Time 2", eq2))
+                for i, p in enumerate(eq) if not p.golpes]
+    if faltando:
+        st.warning("Escolha pelo menos 1 golpe para: " + ", ".join(faltando))
+
+    chave = (assinatura(eq1), assinatura(eq2), n, seed)
+    cache = SS.prob_cache                      # resultados já calculados, por times + batalhas + semente
+    if st.button("Calcular probabilidade", type="primary", disabled=bool(faltando)) and chave not in cache:
+        with st.spinner(f"Simulando {n} batalhas..."):
+            cache[chave] = simular_probabilidade(repo.tabela_tipos, eq1, eq2, n, seed)
+    if chave in cache:
+        mostrar_probabilidade(cache[chave])
+    else:
+        st.info("Clique em “Calcular probabilidade” para simular as batalhas com estes times.")
+
+
+#Página Estatística: o usuário escolhe entre as seções Gráficos e Probabilidade
+def pagina_estatistica(f):
+    st.radio("Seção", ["Gráficos", "Probabilidade"], horizontal=True, key="est_sub", label_visibility="collapsed")
+    if SS.est_sub == "Gráficos":
+        graficos(f)
+    else:
+        probabilidade()
+
+
 #Ponto de entrada da interface: organiza a navegação e decide qual página desenhar
-PAGINAS = ["Pokédex", "Gráficos", "Comparar", "Montador de time", "Batalha"]
+PAGINAS = ["Pokédex", "Estatística", "Comparar", "Montador de time", "Batalha"]
+if SS.get("pagina") == "Gráficos":   # sessão aberta antes de a página ser renomeada
+    SS.pagina = "Estatística"
 st.sidebar.title("Menu")
 pagina = st.sidebar.radio("Navegação", PAGINAS, key="pagina", label_visibility="collapsed")
-f = filtros() if pagina in ("Pokédex", "Gráficos") else df   # os filtros só valem nessas duas páginas
+# os filtros só valem na Pokédex e nos gráficos
+f = filtros() if pagina == "Pokédex" or (pagina == "Estatística" and SS.est_sub == "Gráficos") else df
 
 cab_titulo, cab_tema = st.columns([5, 1])
 cab_titulo.title(pagina)
@@ -538,8 +630,8 @@ with cab_tema:
 
 if pagina == "Pokédex":
     pagina_pokedex(f)
-elif pagina == "Gráficos":
-    pagina_graficos(f)
+elif pagina == "Estatística":
+    pagina_estatistica(f)
 elif pagina == "Comparar":
     pagina_comparar()
 elif pagina == "Montador de time":

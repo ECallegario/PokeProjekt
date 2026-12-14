@@ -749,3 +749,37 @@ def equipe_aleatoria(repo, tamanho=3, nivel=50, rng=None):
         if len(equipe) == tamanho:
             break
     return equipe
+
+
+#Simula n batalhas entre duas equipes, com os dois lados jogando como o bot, e estima a chance de a equipe 1 vencer.
+#A batalha i usa a semente seed + i: com as mesmas equipes e a mesma semente, o resultado é sempre o mesmo.
+#O intervalo de confiança de 95% usa o método de Wilson.
+def simular_probabilidade(tabela, equipe1, equipe2, n=600, seed=2026, limite_turnos=300):
+    vit1 = vit2 = sem_fim = turnos = 0
+    for i in range(n):
+        b = BatalhaEquipes(tabela, equipe1, equipe2, "Time 1", "Time 2", seed=seed + i)
+        while not b.terminou and b.turno < limite_turnos:
+            for lado in b.pendentes:
+                b.substituir(lado, b.escolher_substituto_bot(lado))
+            if b.terminou:
+                break
+            b.executar_turno(b.escolher_acao_bot(b.lado1), b.escolher_acao_bot(b.lado2))
+        if not b.terminou:
+            sem_fim += 1   #batalha que passou do limite de turnos é descartada
+            continue
+        turnos += b.turno
+        if b.vencedor is b.lado1:
+            vit1 += 1
+        else:
+            vit2 += 1
+
+    validas = vit1 + vit2
+    resultado = dict(simuladas=n, seed=seed, vitorias1=vit1, vitorias2=vit2, sem_fim=sem_fim,
+                     prob1=None, intervalo=None, turnos_medios=None)
+    if validas:
+        p, z = vit1 / validas, 1.96
+        centro = (p + z * z / (2 * validas)) / (1 + z * z / validas)
+        meia = z * math.sqrt(p * (1 - p) / validas + z * z / (4 * validas ** 2)) / (1 + z * z / validas)
+        resultado.update(prob1=p, intervalo=(max(0.0, centro - meia), min(1.0, centro + meia)),
+                         turnos_medios=turnos / validas)
+    return resultado
