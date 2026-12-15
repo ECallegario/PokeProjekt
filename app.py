@@ -1,3 +1,5 @@
+import random
+
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -5,8 +7,8 @@ import plotly.io as pio
 import streamlit as st
 from streamlit import config
 
-from nucleo import (CORES_TIPOS, ITENS, NATUREZAS, ORDEM_STATUS, ROTULOS_STATUS, TIPOS_PT, Acao,
-                    BatalhaEquipes, Pokemon, Repositorio, Time, bonito, equipe_aleatoria, simular_probabilidade)
+from nucleo import (CORES_TIPOS, ITENS, NATUREZAS, ORDEM_STATUS, ROTULOS_STATUS, SEED_ESTATISTICA, TIPOS_PT,
+                    Acao, BatalhaEquipes, Pokemon, Repositorio, Time, bonito, equipe_aleatoria, simular_probabilidade)
 
 st.set_page_config(page_title="Poké Pojekt", layout="wide", page_icon=str("favicon-16x16.png"))
 
@@ -40,7 +42,7 @@ TOTAL_MIN, TOTAL_MAX = int(df["Total"].min()), int(df["Total"].max())
 #Valores iniciais dos campos (widgets com chave não recebem valor padrão)
 for _chave, _valor in {"f_faixa": (TOTAL_MIN, TOTAL_MAX), "rank_status": "Total", "cmp_a": IDS[5], "cmp_b": IDS[8],
                        "mont_total": 450, "eq_aleat": True, "eq_tam1": 3, "eq_tam2": 3, "eq_fase": "montagem",
-                       "est_sub": "Gráficos", "prob_tam1": 3, "prob_tam2": 3, "prob_n": 500, "prob_seed": 2026,
+                       "est_sub": "Gráficos", "prob_tam1": 3, "prob_tam2": 3, "prob_n": 500,
                        "prob_cache": {}}.items():
     SS.setdefault(_chave, _valor)
 
@@ -378,9 +380,30 @@ def montar_pokemon(prefixo, titulo, id_padrao):
         st.caption(" | ".join(f"{ROTULOS_STATUS[k]} {previa[k]}" for k in ORDEM_STATUS))
     return Pokemon(esp, nivel, natureza, habilidade, item, [repo.golpe(n) for n in golpes])
 
+#Sorteia uma equipe e preenche os campos dos widgets (roda como callback, antes de a página ser redesenhada).
+#Com semente_base, o n-ésimo sorteio usa a semente (semente_base + n): a sequência de times é sempre a mesma.
+#Sem semente_base, o sorteio é livre.
+def sortear_equipe(prefixo, tamanho, semente_base=None):
+    if semente_base is None:
+        rng = random.Random()
+    else:
+        n = SS.get(f"sorteios_{prefixo}", 0)
+        SS[f"sorteios_{prefixo}"] = n + 1
+        rng = random.Random(semente_base + n)
+    for i, p in enumerate(equipe_aleatoria(repo, tamanho, rng=rng)):
+        k, eid = f"{prefixo}{i}", p.especie.id
+        SS[f"{k}_esp"] = eid
+        SS[f"{k}_nivel"] = p.nivel
+        SS[f"{k}_nat"] = p.natureza
+        SS[f"{k}_hab_{eid}"] = p.habilidade
+        SS[f"{k}_item"] = p.item
+        SS[f"{k}_gol_{eid}"] = [g.nome for g in p.golpes]
+
 #Cria uma equipe
-def montar_equipe(prefixo, titulo, tamanho, padroes):
+def montar_equipe(prefixo, titulo, tamanho, padroes, semente_base=None):
     st.markdown(f"#### {titulo}")
+    st.button(f"Sortear {titulo.lower()}", key=f"sortear_{prefixo}", icon=":material/casino:",
+              on_click=sortear_equipe, args=(prefixo, tamanho, semente_base))
     equipe = []
     for i, aba in enumerate(st.tabs([f"Pokémon {i + 1}" for i in range(tamanho)])):
         with aba:
@@ -580,25 +603,25 @@ def probabilidade():
     cA, cB = st.columns(2)
     tam1 = cA.slider("Pokémon no Time 1 (o seu)", 1, 6, key="prob_tam1")
     tam2 = cB.slider("Pokémon no Time 2 (adversário)", 1, 6, key="prob_tam2")
-    eq1 = montar_equipe("p1_", "Time 1", tam1, PADRAO_1)
-    eq2 = montar_equipe("p2_", "Time 2", tam2, PADRAO_2)
+    eq1 = montar_equipe("p1_", "Time 1", tam1, PADRAO_1, semente_base=SEED_ESTATISTICA)
+    eq2 = montar_equipe("p2_", "Time 2", tam2, PADRAO_2, semente_base=SEED_ESTATISTICA + 10_000)
 
     with st.expander("Opções da simulação"):
         n = st.slider("Batalhas simuladas", 200, 1000, step=100, key="prob_n")
-        seed = int(st.number_input("Semente (seed)", min_value=0, step=1, key="prob_seed"))
         st.caption("Mais batalhas dão um intervalo mais estreito, mas demoram mais (times de 6 Pokémon levam "
-                   "cerca de 1 segundo a cada 100 batalhas). Trocar a semente testa outra amostra de sorte.")
+                   "cerca de 1 segundo a cada 100 batalhas). A semente é fixa, então os mesmos times sempre dão o mesmo resultado, "
+                   "e os sorteios de time seguem sempre a mesma sequência.")
 
     faltando = [f"{t}, Pokémon {i + 1}" for t, eq in (("Time 1", eq1), ("Time 2", eq2))
                 for i, p in enumerate(eq) if not p.golpes]
     if faltando:
         st.warning("Escolha pelo menos 1 golpe para: " + ", ".join(faltando))
 
-    chave = (assinatura(eq1), assinatura(eq2), n, seed)
+    chave = (assinatura(eq1), assinatura(eq2), n)
     cache = SS.prob_cache                      # resultados já calculados, por times + batalhas + semente
     if st.button("Calcular probabilidade", type="primary", disabled=bool(faltando)) and chave not in cache:
         with st.spinner(f"Simulando {n} batalhas..."):
-            cache[chave] = simular_probabilidade(repo.tabela_tipos, eq1, eq2, n, seed)
+            cache[chave] = simular_probabilidade(repo.tabela_tipos, eq1, eq2, n)
     if chave in cache:
         mostrar_probabilidade(cache[chave])
     else:

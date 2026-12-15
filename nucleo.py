@@ -9,6 +9,9 @@ import pandas as pd
 #Caminho para a pasta 'dados'. __file__ é o caminho do arquivo atual, e .parent é a pasta que o contém
 PASTA = Path(__file__).parent / "dados"
 
+#Semente fixa da parte de Estatística: simulações e sorteios de time reproduzíveis
+SEED_ESTATISTICA = 2026
+
 #Constantes para exibição de status e tipos
 ORDEM_STATUS = ["hp", "attack", "defense", "special-attack", "special-defense", "speed"]
 ROTULOS_STATUS = {
@@ -754,7 +757,7 @@ def equipe_aleatoria(repo, tamanho=3, nivel=50, rng=None):
 #Simula n batalhas entre duas equipes, com os dois lados jogando como o bot, e estima a chance de a equipe 1 vencer.
 #A batalha i usa a semente seed + i: com as mesmas equipes e a mesma semente, o resultado é sempre o mesmo.
 #O intervalo de confiança de 95% usa o método de Wilson.
-def simular_probabilidade(tabela, equipe1, equipe2, n=600, seed=2026, limite_turnos=300):
+def simular_probabilidade(tabela, equipe1, equipe2, n=600, seed=SEED_ESTATISTICA, limite_turnos=300):
     vit1 = vit2 = sem_fim = turnos = 0
     for i in range(n):
         b = BatalhaEquipes(tabela, equipe1, equipe2, "Time 1", "Time 2", seed=seed + i)
